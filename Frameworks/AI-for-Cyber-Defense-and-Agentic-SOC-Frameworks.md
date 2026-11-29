@@ -29,106 +29,15 @@ Detection-in-depth enrichment
 Governance, triage, sharing, tuning, and response
 ```
 
-## 1. Agentic Threat Hunting Framework - ATHF
+## 1-3. ATHF and ADEF operational frameworks
 
-ATHF structures threat hunting through the **LOCK** lifecycle:
-
-- **Learn** - establish the threat hypothesis, intelligence basis, scope, and assumptions.
-- **Observe** - inspect available telemetry and establish relevant behavioral baselines.
-- **Check** - test the hypothesis using repeatable queries, analytics, and evidence.
-- **Keep** - preserve findings, decisions, queries, evidence, and lessons for future hunts.
-
-ATHF helps transform threat hunting from an analyst-dependent activity into a repeatable and searchable body of operational knowledge. Its value is particularly relevant when AI agents assist analysts because agents require explicit context, evidence, and previous decisions rather than undocumented institutional knowledge.
-
-### Primary value
-
-- Standardizes threat-hunting activities.
-- Preserves hunt reasoning and evidence.
-- Supports collaboration between analysts and AI agents.
-- Improves repeatability and organizational learning.
-- Creates a potential pathway from hunt findings to detection engineering.
-
-## 2. Agentic Detection Engineering Framework - ADEF
-
-ADEF provides a durable-memory and lifecycle layer for detection engineering. It complements existing rules without requiring organizations to replace their SIEM, query language, or detection repository.
-
-ADEF uses the **FORGE** lifecycle:
-
-- **Find** - identify a coverage gap, threat-intelligence requirement, or validated hunt result.
-- **Observe** - analyze baseline telemetry and expected behavior.
-- **Refine** - test, backtest, compare, validate, and improve the detection logic.
-- **Govern** - apply ownership, quality gates, approval, deployment controls, and review schedules.
-- **Evolve** - tune, replace, deprecate, or retire the detection based on operational evidence.
-
-ADEF places a structured journal and metadata record beside each detection. The record preserves why the detection exists, how it was validated, what tuning decisions were made, who approved changes, and when the rule should be reviewed again.
-
-### Primary value
-
-- Preserves institutional memory for detection rules.
-- Supports native rule formats rather than introducing another query language.
-- Provides cataloging, lifecycle tracking, schema checking, and ATT&CK coverage analysis.
-- Enables AI assistants through CLI, skills, and MCP interfaces.
-- Maintains a human-in-the-loop model in which agents propose and engineers approve.
-
-## 3. ATHF and ADEF as complementary frameworks
-
-| Dimension | ATHF | ADEF |
-| --- | --- | --- |
-| Primary discipline | Threat hunting | Detection engineering |
-| Core question | Is this activity present in our environment? | How should this behavior become a governed production alert? |
-| Lifecycle | LOCK | FORGE |
-| Unit of work | Hunt | Detection rule and journal |
-| Main output | Validated hunt finding and retained evidence | Tested, governed, and maintained detection |
-| AI role | Assist hypothesis development, analysis, and knowledge retrieval | Assist authoring, validation, comparison, schema checking, and lifecycle recommendations |
-| Human role | Approve scope, conclusions, and escalation | Approve rule logic, deployment, tuning, and retirement |
-
-The two frameworks should be treated as paired operational frameworks rather than competing methodologies. ATHF develops and validates knowledge about adversary behavior. ADEF converts resilient and repeatable findings into maintained detections.
+The canonical operational lifecycle, LOCK and FORGE definitions, comparison, journals and promotion criteria are maintained in [Detection Engineering: ATHF and ADEF](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Threat-Hunting-Frameworks/Agentic-Threat-Hunting-and-Detection-Engineering-Frameworks.md). Update that document rather than maintaining a second copy here.
 
 ## 4. Offensive Cyber Agent Detection-in-Depth
 
 IAPS argues that offensive cyber agents may create a detection gap because they combine autonomous tool use, rapid adaptation, scale, and low-cost iteration. Traditional EDR, NDR, identity, SIEM, and threat-intelligence controls remain necessary, but defenders may need additional layers designed specifically for agentic activity.
 
-### Five IAPS mechanisms
-
-| Mechanism | Defensive role | SOC integration |
-| --- | --- | --- |
-| Agent Identifiers for Critical Infrastructure | Persistent, cryptographically verifiable credentials or attestations attached to agent traffic | Ingest agent identifier, issuer, signature, workload binding, target, and revocation state into SIEM |
-| Agent Honeypots | Decoys designed to attract autonomous attackers and reveal how they operate | Correlate decoy discovery, tool selection, honeytoken use, adaptation, and downstream actions |
-| AI-Automated Alert Analysis and Triage | Use AI to filter and interpret high-volume agentic detection signals | Preserve source alerts, model analysis, confidence, rationale, policy decision, and analyst disposition |
-| Agentic Security Alert Standard | Standardize the reporting of suspected agentic threats | Define a common schema for agent identity, evidence, actions, targets, confidence, and recommended response |
-| Agentic Cybersecurity Exchange (ACE) | Coordinate model-provider and cloud-provider detection and disruption | Support provider-origin intelligence, cross-target correlation, revocation, and ecosystem disruption |
-
-### Detection principle
-
-```text
-Agent-origin evidence
-  + endpoint/network/identity telemetry
-  + deception telemetry
-  + policy and containment events
-  + provider/cloud evidence
-  = stronger agentic threat assessment
-```
-
-No single layer should be treated as definitive attribution.
-
-### SOC telemetry additions
-
-Agentic SOC programs should add:
-
-- Agent and workload identity
-- Model and provider
-- Tool-call traces
-- Prompt or protected prompt metadata
-- Memory changes
-- Sandbox and container boundary events
-- Policy allow/deny decisions
-- Approval state
-- Kill-switch and stop events
-- Credential revocations
-- Egress-control events
-- Deception and canary activation
-
-The companion [Cybersecurity Detection Engineering repository](https://github.com/yuval14/Cybersecurity-Detection-Engineering) implements these concepts as detection and correlation scenarios.
+For the operational mechanisms, telemetry and assessment workflow, see [Offensive Cyber Agent Detection-in-Depth](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/Offensive-Cyber-Agent-Detection-in-Depth.md). For SOC-specific monitoring and protocol detection, use [Agentic SOC Detection](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Agentic-SOC-Detection/README.md).
 
 ## 5. Differential Access for Cyber-Capable Models
 
@@ -178,20 +87,7 @@ Verified defender identity
 
 ## 6. Adoption considerations
 
-A practical adoption sequence is:
-
-1. Select one representative hunt and one production detection.
-2. Document the hunt using the LOCK lifecycle.
-3. Catalog the existing detection repository using ADEF in read-only mode.
-4. Declare and validate the relevant telemetry schema.
-5. Create or enrich the detection journal.
-6. Test the rule against historical and representative data.
-7. Require peer review and human approval before deployment.
-8. Measure false-positive rate, alert volume, precision, data-source dependency, and review status.
-9. Add agent identity, tool-call, containment, deception, and policy telemetry where AI agents are deployed.
-10. Establish periodic tuning and retirement reviews.
-11. For high-capability defensive models, implement differential access with purpose binding, target restrictions, and revocation.
-12. Expand only after validating operational value and governance effectiveness.
+Operational detection adoption, quality gates, validation and ongoing assurance are maintained in [Detection Assurance](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Detection-Assurance/README.md). AI-specific authorization and control requirements remain below.
 
 ## 7. Security and assurance assessment
 
@@ -228,7 +124,7 @@ Required controls should include:
 
 ## 9. Relationship to other repositories
 
-- This repository documents ATHF and ADEF as **AI-enabled cyber-defense and agentic SOC frameworks**.
+- Detection Engineering is the canonical operational owner for ATHF and ADEF; this repository retains AI governance, security and assurance context.
 - The [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering) repository implements detection-in-depth concepts as AIDAF, hunting scenarios, and SIEM correlations.
 - The [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling) repository may reference CLI, MCP, skills, schema-validation, cataloging, and workbook capabilities as technical tooling.
 
