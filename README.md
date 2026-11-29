@@ -329,3 +329,7 @@ Including:
 - [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books)
 
 [Research portfolio - Yuval Sinay](https://github.com/yuval14)
+
+## Canonical operational detection resources
+
+For operational detection coverage, testing, drift, SOC monitoring and OT/ICS, use [Detection Assurance](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Detection-Assurance/README.md). AI security architecture and threat taxonomies remain in this repository. See the shared [content ownership map](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/CONTENT-OWNERSHIP.md) before adding overlapping material.
