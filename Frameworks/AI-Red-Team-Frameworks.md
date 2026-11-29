@@ -140,3 +140,9 @@ OWASP GenAI Security Project. (2026, October 27). *LLM exploit generation guide 
 OpenAI. (2023). *Preparedness framework*. https://openai.com/safety/preparedness/
 
 Yang, Y., Zheng, X., Wu, H., Cheng, H., Shi, X., Guo, J., Yang, B., Zhou, Y., Wu, X., & Ying, Z. (2026). *Securing the AI agent: A unified framework for multi-layer agent red teaming*. arXiv. https://arxiv.org/abs/2606.31227
+
+## Physical Red Team Framework (PRTF)
+
+[Physical Red Team Framework v1.0](https://redteam.vip/prtf/) is a practitioner-maintained taxonomy from RedTeam.vip covering 108 techniques across nine tactics for authorized physical security assessments, licensed under CC BY 4.0. It is not an AI-specific framework or a formal standard. Its relevance to AI security includes physical protection of AI data centers, compute infrastructure, access controls, hardware integrity, and converged cyber-physical threat modeling. Use it as a complementary reference alongside MITRE ATLAS and AI red teaming guidance, within explicitly authorized assessment boundaries.
+
+Reference: RedTeam.vip. (n.d.). *Physical Red Team Framework (Version 1.0).* https://redteam.vip/prtf/
