@@ -333,3 +333,5 @@ Including:
 ## Canonical operational detection resources
 
 For operational detection coverage, testing, drift, SOC monitoring and OT/ICS, use [Detection Assurance](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Detection-Assurance/README.md). AI security architecture and threat taxonomies remain in this repository. See the shared [content ownership map](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/CONTENT-OWNERSHIP.md) before adding overlapping material.
+
+The shared [automated content audit](https://github.com/yuval14/Cybersecurity-Detection-Engineering/actions/workflows/quality.yml) is maintained in Detection Engineering. It checks both repositories on its scheduled runs; no duplicate audit implementation is maintained here.
