@@ -1,0 +1,36 @@
+{
+  "author": "Yuval Sinay",
+  "orcid": "https://orcid.org/0000-0002-0781-1338",
+  "projects": [
+    {
+      "name": "AI Cyber Shield",
+      "url": "https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield",
+      "description": "AI security, safety, governance and agentic AI research"
+    },
+    {
+      "name": "Cyber Attribution",
+      "url": "https://github.com/yuval14/Cyber-Attribution",
+      "description": "Cyber attribution frameworks, evidence assessment and research data"
+    },
+    {
+      "name": "Cybersecurity Detection Engineering",
+      "url": "https://github.com/yuval14/Cybersecurity-Detection-Engineering",
+      "description": "Threat-informed detection, Sigma rules and threat hunting"
+    },
+    {
+      "name": "AI Security Tooling",
+      "url": "https://github.com/yuval14/AI-Security-Tooling",
+      "description": "Security tools and resources for artificial intelligence"
+    },
+    {
+      "name": "Managing the Cyber Frontline",
+      "url": "https://github.com/yuval14/Managing-the-Cyber-Frontline",
+      "description": "Cyber defense management and leadership"
+    },
+    {
+      "name": "Military Strategy Books",
+      "url": "https://github.com/yuval14/Military-Strategy-Books",
+      "description": "International bibliography of military and strategic thought"
+    }
+  ]
+}
