@@ -1,0 +1,262 @@
+[
+  {
+    "title": "AI Agent Identity Authorization and Accountability",
+    "path": "AI-Agent-Security/AI-Agent-Identity-Authorization-and-Accountability.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "AI Agent Threat Matrix",
+    "path": "AI-Agent-Security/AI-Agent-Threat-Matrix.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "AI Cyber Deception",
+    "path": "AI-Agent-Security/AI-Cyber-Deception.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "Agent Monitoring and Control Evaluation",
+    "path": "AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "Context Bombs and AI Deception",
+    "path": "AI-Agent-Security/Context-Bombs-and-AI-Deception.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "Prompt Injection Defenses",
+    "path": "AI-Agent-Security/Prompt-Injection-Defenses.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "AI Free Courses",
+    "path": "AI-Free-Courses/AI-Free-Courses.md",
+    "group": "AI Free Courses"
+  },
+  {
+    "title": "AI Incident Repositories",
+    "path": "AI-Incident-Repositories.md",
+    "group": "AI Incident Repositories"
+  },
+  {
+    "title": "OWASP Agentic AI Security Incidents",
+    "path": "AI-Incident-Repositories/OWASP-Agentic-AI-Security-Incidents.md",
+    "group": "AI Incident Repositories"
+  },
+  {
+    "title": "AI Incident Repositories",
+    "path": "AI-Incident-Repositories/README.md",
+    "group": "AI Incident Repositories"
+  },
+  {
+    "title": "AI Incident Response Standards and Frameworks",
+    "path": "AI-Incident-Response/AI-Incident-Response-Standards-and-Frameworks.md",
+    "group": "AI Incident Response"
+  },
+  {
+    "title": "OWASP AI Maturity Assessment",
+    "path": "AI-Maturity-Model/OWASP-AI-Maturity-Assessment.md",
+    "group": "AI Maturity Model"
+  },
+  {
+    "title": "Why AI Projects Fail and How They Succeed",
+    "path": "AI-Project-Failure-and-Success/Why-AI-Projects-Fail-and-How-They-Succeed.md",
+    "group": "AI Project Failure and Success"
+  },
+  {
+    "title": "AI Workforce",
+    "path": "AI-Workforce/AI-Workforce.md",
+    "group": "AI Workforce"
+  },
+  {
+    "title": "AI Agent Security",
+    "path": "Frameworks/AI-Agent-Security.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Governance Risk and Assurance Frameworks",
+    "path": "Frameworks/AI-Governance-Risk-and-Assurance-Frameworks.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Governance and Assurance",
+    "path": "Frameworks/AI-Governance-and-Assurance.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Integrity",
+    "path": "Frameworks/AI-Integrity.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Red Team Frameworks",
+    "path": "Frameworks/AI-Red-Team-Frameworks.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Runtime Threat Matrix",
+    "path": "Frameworks/AI-Runtime-Threat-Matrix.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Safety vs AI Security",
+    "path": "Frameworks/AI-Safety-vs-AI-Security.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Security Frameworks",
+    "path": "Frameworks/AI-Security-Frameworks.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Threat Modeling Frameworks",
+    "path": "Frameworks/AI-Threat-Modeling-Frameworks.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI for Cyber Defense and Agentic SOC Frameworks",
+    "path": "Frameworks/AI-for-Cyber-Defense-and-Agentic-SOC-Frameworks.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "Australia Voluntary AI Safety Standard",
+    "path": "Frameworks/Australia-Voluntary-AI-Safety-Standard.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "CETaS Behavioural Assurance of Agentic AI",
+    "path": "Frameworks/CETaS-Behavioural-Assurance-of-Agentic-AI.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "CO STAR Prompt Engineering for Cybersecurity",
+    "path": "Frameworks/CO-STAR-Prompt-Engineering-for-Cybersecurity.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "CUSTODY Autonomous Agent Containment Framework",
+    "path": "Frameworks/CUSTODY-Autonomous-Agent-Containment-Framework.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "CyberAI Field Guide",
+    "path": "Frameworks/CyberAI-Field-Guide.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "FAIR AIR Approach",
+    "path": "Frameworks/FAIR-AIR-Approach.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "FAR AI Persuasion Undermining Control",
+    "path": "Frameworks/FAR-AI-Persuasion-Undermining-Control.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "GDM AI Control Roadmap",
+    "path": "Frameworks/GDM-AI-Control-Roadmap.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "Google DeepMind Frontier Safety Framework",
+    "path": "Frameworks/Google-DeepMind-Frontier-Safety-Framework.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "Layered Attack Surface Model LASM",
+    "path": "Frameworks/Layered-Attack-Surface-Model-LASM.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "MLSecOps Practical Reference Guide",
+    "path": "Frameworks/MLSecOps-Practical-Reference-Guide.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "NIST TEVV Athlon Framework",
+    "path": "Frameworks/NIST-TEVV-Athlon-Framework.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "OWASP State of Agentic AI Security and Governance",
+    "path": "Frameworks/OWASP-State-of-Agentic-AI-Security-and-Governance.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "PALO Framework",
+    "path": "Frameworks/PALO-Framework.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "Queensland Government FAIRA",
+    "path": "Frameworks/Queensland-Government-FAIRA.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "UK Government AI Risk Management Toolkit",
+    "path": "Frameworks/UK-Government-AI-Risk-Management-Toolkit.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Organizational Certifications",
+    "path": "Organizational-Certifications/AI-Organizational-Certifications.md",
+    "group": "Organizational Certifications"
+  },
+  {
+    "title": "Professional Certifications / CAIO Executive Certification",
+    "path": "Professional-Certifications/CAIO-Executive-Certification/README.md",
+    "group": "Professional Certifications"
+  },
+  {
+    "title": "Vendor Lock In and Mitigation",
+    "path": "Professional-Certifications/CAIO-Executive-Certification/Vendor-Lock-In-and-Mitigation.md",
+    "group": "Professional Certifications"
+  },
+  {
+    "title": "Professional AI Security and AI Safety Certifications",
+    "path": "Professional-Certifications/Professional-AI-Security-and-AI-Safety-Certifications.md",
+    "group": "Professional Certifications"
+  },
+  {
+    "title": "System Hardening Against AI Threats",
+    "path": "System-Hardening/System-Hardening-Against-AI-Threats.md",
+    "group": "System Hardening"
+  },
+  {
+    "title": "Covert Use of AI in Offensive Cyber Operations",
+    "path": "Threat-Landscape/Covert-Use-of-AI-in-Offensive-Cyber-Operations.md",
+    "group": "Threat Landscape"
+  },
+  {
+    "title": "Frontier Cyber Capability Acceleration",
+    "path": "Threat-Landscape/Frontier-Cyber-Capability-Acceleration.md",
+    "group": "Threat Landscape"
+  },
+  {
+    "title": "Highly Autonomous Cyber Capable Agents",
+    "path": "Threat-Landscape/Highly-Autonomous-Cyber-Capable-Agents.md",
+    "group": "Threat Landscape"
+  },
+  {
+    "title": "Kimi Claw Always On Agent Risk",
+    "path": "Threat-Landscape/Kimi-Claw-Always-On-Agent-Risk.md",
+    "group": "Threat Landscape"
+  },
+  {
+    "title": "OpenAI Hugging Face Autonomous Agent Incident",
+    "path": "Threat-Landscape/OpenAI-Hugging-Face-Autonomous-Agent-Incident.md",
+    "group": "Threat Landscape"
+  },
+  {
+    "title": "Threat Landscape",
+    "path": "Threat-Landscape/README.md",
+    "group": "Threat Landscape"
+  },
+  {
+    "title": "Safety Induced Analysis Denial SIAD",
+    "path": "Threat-Landscape/Safety-Induced-Analysis-Denial-SIAD.md",
+    "group": "Threat Landscape"
+  }
+]

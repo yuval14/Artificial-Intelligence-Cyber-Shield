@@ -1,5 +1,16 @@
 # Artificial Intelligence Cyber Shield
 
+![AI Cyber Shield research portal](Images/ai-cyber-shield-portal.svg)
+
+[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/)
+
+| Research documents | Knowledge areas | Interactive portal |
+| ---: | ---: | --- |
+| 52 | 12 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+
+Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
+
+
 Artificial Intelligence Cyber Shield is a comprehensive public knowledge base dedicated to **AI Security**, **AI Safety**, **AI Governance**, **AI Assurance**, **AI Agent Security**, **AI Red Teaming**, and **Cyber Defense** in the age of intelligent systems.
 
 The repository brings together leading international frameworks, standards, threat models, security controls, red team methodologies, incident repositories, governance guidance, professional certifications, organizational certifications, assurance programs, and engineering best practices into a single reference for researchers, security professionals, policymakers, architects, CISOs, and national security practitioners.

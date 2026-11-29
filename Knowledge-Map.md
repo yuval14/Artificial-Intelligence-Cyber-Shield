@@ -1,0 +1,95 @@
+# Knowledge Map
+
+![Knowledge area distribution](Images/knowledge-map.svg)
+
+[Interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) · [JSON index](knowledge-index.json)
+
+This index reflects the research documents present at the time of creation. It excludes repository governance files and is not a count of individual external references.
+
+## AI Agent Security
+
+- [AI Agent Identity Authorization and Accountability](AI-Agent-Security/AI-Agent-Identity-Authorization-and-Accountability.md)
+- [AI Agent Threat Matrix](AI-Agent-Security/AI-Agent-Threat-Matrix.md)
+- [AI Cyber Deception](AI-Agent-Security/AI-Cyber-Deception.md)
+- [Agent Monitoring and Control Evaluation](AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md)
+- [Context Bombs and AI Deception](AI-Agent-Security/Context-Bombs-and-AI-Deception.md)
+- [Prompt Injection Defenses](AI-Agent-Security/Prompt-Injection-Defenses.md)
+
+## AI Free Courses
+
+- [AI Free Courses](AI-Free-Courses/AI-Free-Courses.md)
+
+## AI Incident Repositories
+
+- [AI Incident Repositories](AI-Incident-Repositories.md)
+- [OWASP Agentic AI Security Incidents](AI-Incident-Repositories/OWASP-Agentic-AI-Security-Incidents.md)
+- [AI Incident Repositories](AI-Incident-Repositories/README.md)
+
+## AI Incident Response
+
+- [AI Incident Response Standards and Frameworks](AI-Incident-Response/AI-Incident-Response-Standards-and-Frameworks.md)
+
+## AI Maturity Model
+
+- [OWASP AI Maturity Assessment](AI-Maturity-Model/OWASP-AI-Maturity-Assessment.md)
+
+## AI Project Failure and Success
+
+- [Why AI Projects Fail and How They Succeed](AI-Project-Failure-and-Success/Why-AI-Projects-Fail-and-How-They-Succeed.md)
+
+## AI Workforce
+
+- [AI Workforce](AI-Workforce/AI-Workforce.md)
+
+## Frameworks
+
+- [AI Agent Security](Frameworks/AI-Agent-Security.md)
+- [AI Governance Risk and Assurance Frameworks](Frameworks/AI-Governance-Risk-and-Assurance-Frameworks.md)
+- [AI Governance and Assurance](Frameworks/AI-Governance-and-Assurance.md)
+- [AI Integrity](Frameworks/AI-Integrity.md)
+- [AI Red Team Frameworks](Frameworks/AI-Red-Team-Frameworks.md)
+- [AI Runtime Threat Matrix](Frameworks/AI-Runtime-Threat-Matrix.md)
+- [AI Safety vs AI Security](Frameworks/AI-Safety-vs-AI-Security.md)
+- [AI Security Frameworks](Frameworks/AI-Security-Frameworks.md)
+- [AI Threat Modeling Frameworks](Frameworks/AI-Threat-Modeling-Frameworks.md)
+- [AI for Cyber Defense and Agentic SOC Frameworks](Frameworks/AI-for-Cyber-Defense-and-Agentic-SOC-Frameworks.md)
+- [Australia Voluntary AI Safety Standard](Frameworks/Australia-Voluntary-AI-Safety-Standard.md)
+- [CETaS Behavioural Assurance of Agentic AI](Frameworks/CETaS-Behavioural-Assurance-of-Agentic-AI.md)
+- [CO STAR Prompt Engineering for Cybersecurity](Frameworks/CO-STAR-Prompt-Engineering-for-Cybersecurity.md)
+- [CUSTODY Autonomous Agent Containment Framework](Frameworks/CUSTODY-Autonomous-Agent-Containment-Framework.md)
+- [CyberAI Field Guide](Frameworks/CyberAI-Field-Guide.md)
+- [FAIR AIR Approach](Frameworks/FAIR-AIR-Approach.md)
+- [FAR AI Persuasion Undermining Control](Frameworks/FAR-AI-Persuasion-Undermining-Control.md)
+- [GDM AI Control Roadmap](Frameworks/GDM-AI-Control-Roadmap.md)
+- [Google DeepMind Frontier Safety Framework](Frameworks/Google-DeepMind-Frontier-Safety-Framework.md)
+- [Layered Attack Surface Model LASM](Frameworks/Layered-Attack-Surface-Model-LASM.md)
+- [MLSecOps Practical Reference Guide](Frameworks/MLSecOps-Practical-Reference-Guide.md)
+- [NIST TEVV Athlon Framework](Frameworks/NIST-TEVV-Athlon-Framework.md)
+- [OWASP State of Agentic AI Security and Governance](Frameworks/OWASP-State-of-Agentic-AI-Security-and-Governance.md)
+- [PALO Framework](Frameworks/PALO-Framework.md)
+- [Queensland Government FAIRA](Frameworks/Queensland-Government-FAIRA.md)
+- [UK Government AI Risk Management Toolkit](Frameworks/UK-Government-AI-Risk-Management-Toolkit.md)
+
+## Organizational Certifications
+
+- [AI Organizational Certifications](Organizational-Certifications/AI-Organizational-Certifications.md)
+
+## Professional Certifications
+
+- [Professional Certifications / CAIO Executive Certification](Professional-Certifications/CAIO-Executive-Certification/README.md)
+- [Vendor Lock In and Mitigation](Professional-Certifications/CAIO-Executive-Certification/Vendor-Lock-In-and-Mitigation.md)
+- [Professional AI Security and AI Safety Certifications](Professional-Certifications/Professional-AI-Security-and-AI-Safety-Certifications.md)
+
+## System Hardening
+
+- [System Hardening Against AI Threats](System-Hardening/System-Hardening-Against-AI-Threats.md)
+
+## Threat Landscape
+
+- [Covert Use of AI in Offensive Cyber Operations](Threat-Landscape/Covert-Use-of-AI-in-Offensive-Cyber-Operations.md)
+- [Frontier Cyber Capability Acceleration](Threat-Landscape/Frontier-Cyber-Capability-Acceleration.md)
+- [Highly Autonomous Cyber Capable Agents](Threat-Landscape/Highly-Autonomous-Cyber-Capable-Agents.md)
+- [Kimi Claw Always On Agent Risk](Threat-Landscape/Kimi-Claw-Always-On-Agent-Risk.md)
+- [OpenAI Hugging Face Autonomous Agent Incident](Threat-Landscape/OpenAI-Hugging-Face-Autonomous-Agent-Incident.md)
+- [Threat Landscape](Threat-Landscape/README.md)
+- [Safety Induced Analysis Denial SIAD](Threat-Landscape/Safety-Induced-Analysis-Denial-SIAD.md)
