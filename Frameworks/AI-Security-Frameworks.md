@@ -281,3 +281,21 @@ Richards, J., Piorkowski, D., Hind, M., Houde, S., Mojsilovic, A., & Varshney, K
 Vassilev, A., Oprea, A., Fordyce, A., Davies, X., & Hamin, M. (2026). *Adversarial machine learning: A taxonomy and terminology of attacks and mitigations* (NIST SP 2400-102 E2026, initial public draft). National Institute of Standards and Technology. https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd
 
 Vijay Arya, R., Bellamy, K. E., Chen, P.-Y., Dhurandhar, A., Hind, M., Hoffman, S. C., Houde, S., Liao, Q. V., Luss, R., Mojsilovic, A., Mourad, S., Pedemonte, P., Raghavendra, R., Richards, J., Sattigeri, P., Shanmugam, K., Singh, M., Varshney, K. R., Wei, D., & Zhang, Y. (2019). *One explanation does not fit all: A toolkit and taxonomy of AI explainability techniques*. arXiv. https://arxiv.org/abs/1909.03012
+
+## Frontier AI infrastructure and data center security
+
+### SL5 Standard for AI Security
+
+[SL5 Standard for AI Security](https://standard.sl5.org/) (v0.1, updated November 13, 2026) is a preliminary control profile for frontier infrastructure targeting resistance to sophisticated state-level adversaries. It covers 60 controls across 12 families, prioritizing long-lead investments, and draws on NIST SP 800-53 Rev. 5, NIST SP 800-161 and ICD 705-derived facility requirements. It is not a mandatory certification baseline.
+
+### AI Data Centre Security Guide
+
+[NHI Mgmt Group's AI Data Centre Security Guide](https://nhimg.org/ai-data-centre-security-guide) (updated November 11, 2026) provides practitioner guidance on facility protection, model-weight security, accelerator and firmware integrity, management-plane isolation, workload identities, supply-chain assurance and monitoring. It includes mappings to NIST controls, ATT&CK and ATLAS. Treat it as secondary practitioner guidance, not a formal standard.
+
+These resources complement [PRTF and AI red teaming](AI-Red-Team-Frameworks.md#physical-red-team-framework-prtf) and OWASP neocloud guidance.
+
+References:
+
+Security Level 5. (2026, November 13). *SL5 standard for AI security* (Version 0.1). https://standard.sl5.org/
+
+NHI Mgmt Group. (2026, November 11). *AI data centre security guide: Protecting compute, weights and facilities at frontier scale*. https://nhimg.org/ai-data-centre-security-guide
