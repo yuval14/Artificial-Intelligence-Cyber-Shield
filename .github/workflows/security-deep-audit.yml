@@ -1,0 +1,21 @@
+name: History and document security audit
+on:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * 1'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install PDF metadata parser
+        run: python3 -m pip install 'pypdf==6.10.0'
+      - name: Audit history and documents
+        run: python3 scripts/security_deep_audit.py
