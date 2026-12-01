@@ -105,3 +105,20 @@ Organizations should calibrate thresholds to their operating environment and avo
 
 ## Key Principle
 AI agent security requires control over authority, not only control over language. Models may interpret untrusted content, but deterministic security mechanisms must decide what the agent is allowed to access, remember, disclose, and execute.
+
+## Reasoning-layer threat extensions
+
+Source: Freja, Catak, and Rong (2027), [survey](https://doi.org/10.1007/s10207-026-01359-2). Controls below are repository recommendations, not validated mitigations.
+
+| Threat | Cluster | Proposed control |
+|---|---|---|
+| Reasoning backdoors | T1 | Model provenance and controlled plan validation |
+| CoT hijacking | T1 | Independent plan and action checks |
+| Reasoning-style poisoning | T1 | Evidence-based verification and anomaly monitoring |
+| Reasoning amplification DoS | T1 | Inference budgets and timeouts |
+| Adaptive reasoning manipulation | T1/T3 | Adaptive testing and independent enforcement |
+| Multi-turn intent hiding | T3 | Cumulative trajectory assessment |
+| Monitor-aware obfuscation | T4 | Independent execution evidence and monitor stress tests |
+| Sandbagging | T4 | Held-out capability evaluations and independent outcome checks |
+
+See [Agentic Reasoning Security](Agentic-Reasoning-Security.md) for scope and limitations.
