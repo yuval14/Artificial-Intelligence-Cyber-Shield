@@ -20,6 +20,11 @@
     "group": "AI Agent Security"
   },
   {
+    "title": "Agentic Reasoning Security",
+    "path": "AI-Agent-Security/Agentic-Reasoning-Security.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "Context Bombs and AI Deception",
     "path": "AI-Agent-Security/Context-Bombs-and-AI-Deception.md",
     "group": "AI Agent Security"
