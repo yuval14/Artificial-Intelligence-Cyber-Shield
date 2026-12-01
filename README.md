@@ -6,7 +6,7 @@
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
-| 52 | 12 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| 53 | 12 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
 
 Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
 
@@ -105,6 +105,7 @@ Selected pages reviewed on 2026-10-16 distinguish peer-reviewed papers, preprint
 | [AI Cyber Deception](AI-Agent-Security/AI-Cyber-Deception.md) | CHeaT, AgentTrap, Honeyval, and IAPS research with limitations |
 | [AI Agent Threat Matrix](AI-Agent-Security/AI-Agent-Threat-Matrix.md) | Distributed attacks, monitoring integrity, review evasion, and controls |
 | [Agent Monitoring and Control Evaluation](AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md) | METR and AISI research, test records, metric definitions, and reporting guidance |
+| [Agentic Reasoning Security](AI-Agent-Security/Agentic-Reasoning-Security.md) | Reasoning-layer threats, defense intervention, evaluation evidence, and research gaps |
 | [AI Red Team Frameworks](Frameworks/AI-Red-Team-Frameworks.md) | Monitor and control-pipeline exercises alongside existing evaluation methods |
 
 ## Additional knowledge areas
