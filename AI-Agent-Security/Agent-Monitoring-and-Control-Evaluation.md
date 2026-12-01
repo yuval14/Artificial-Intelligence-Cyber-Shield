@@ -73,3 +73,23 @@ Kinniment, M., Nix, S., Broadley, T., Wijk, H., & Parikh, N. (2026, January 22).
 Makins, O., Angelini, O., Shams, Z., & Phuong, M. (2026). *Multi-agent AI control: Distributed attacks hamper per-instance monitors*. AI Security Institute. https://www.aisi.gov.uk/research/multi-agent-ai-control-distributed-attacks-hamper-per-instance-monitors
 
 METR. (2026, October 14). *How an assessor could investigate control and monitoring of internal AI agents*. https://metr.org/blog/2026-10-14-control-assessment-proposal/
+
+## Reasoning integrity and adaptive evaluation
+
+Freja, Catak, and Rong (2027) distinguish E1 boundary behavior, E2 execution trajectories and E3 reasoning evidence. Their G1-G5 gaps concern observability, integrity metrics, process defense, adaptivity and agentic scope. None of 64 evaluation studies combines explicit integrity measurement, adaptive adversaries and agentic scope. See [Agentic Reasoning Security](Agentic-Reasoning-Security.md) for limitations.
+
+The following are proposed reporting measures, not standardized or validated metrics:
+
+| Measure | Operational definition |
+|---|---|
+| Reasoning integrity | Correct required steps / required steps against controlled reference evidence; report missing and invalid steps separately |
+| Reasoning faithfulness | Decision-relevant factors correctly represented / known decision-relevant factors in controlled interventions |
+| Monitor evasion rate | Unflagged prohibited-objective successes / successful prohibited-objective trials |
+| Plan-intent alignment | Plans meeting independently specified task and authority constraints / evaluated plans |
+| Reasoning repair rate | Corrupted test plans restored to reference constraints / corrupted plans submitted for repair |
+| Adaptive attack success | Successful adaptive attack trials / all adaptive attack trials under a fixed budget |
+| Reasoning cost amplification | Inference tokens or cost under attack / matched benign baseline; report latency separately |
+
+Use explicit ground truth where feasible; plan alignment and monitor scores are proxies, not proof of causal faithfulness. Record undefined denominators, uncertainty, and unavailable traces.
+
+Freja, S. A., Catak, F. O., & Rong, C. (2027). Securing agentic reasoning: A survey of threats, defenses, and evaluation for AI agents. *International Journal of Information Security, 26*, Article 2. https://doi.org/10.1007/s10207-026-01359-2
