@@ -8,6 +8,8 @@ This index reflects the research documents present at the time of creation. It e
 
 ## AI Agent Security
 
+- [Agentic Reasoning Security](AI-Agent-Security/Agentic-Reasoning-Security.md)
+
 - [AI Agent Identity Authorization and Accountability](AI-Agent-Security/AI-Agent-Identity-Authorization-and-Accountability.md)
 - [AI Agent Threat Matrix](AI-Agent-Security/AI-Agent-Threat-Matrix.md)
 - [AI Cyber Deception](AI-Agent-Security/AI-Cyber-Deception.md)
