@@ -71,3 +71,7 @@ Prompt injection is a class of attacks in which adversarial instructions alter a
 
 ## Key Principle
 Prompt injection should be treated as a system-security problem rather than only a prompt-engineering problem. The strongest design assumes that some malicious context will reach the model and prevents that context from obtaining authority over tools, secrets, memory, and consequential actions.
+
+## Reasoning-centered defense coverage
+
+Freja, Catak, and Rong (2027) distinguish D1 boundary filtering, D2 runtime execution control and D3 reasoning-aware defenses. Map the existing seven-layer architecture to these intervention points without treating them as equivalent. Combine content isolation with external authorization and independent plan validation; reasoning repair or trace monitoring cannot replace enforcement. See [Agentic Reasoning Security](Agentic-Reasoning-Security.md) and the [source survey](https://doi.org/10.1007/s10207-026-01359-2).
