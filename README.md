@@ -48,6 +48,8 @@ The main goal is to connect AI governance, AI safety, AI threat modeling, red te
 
 ## Strategic foresight and national resilience
 
+[Open the interactive Strategic Foresight knowledge hub](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/AI-Strategic-Foresight/) (GitHub Pages, when enabled).
+
 - [AI Strategic Foresight and National Resilience](AI-Strategic-Foresight/README.md) - 11 curated external sources on AI trajectories, horizon scanning, emerging critical risks, anticipatory governance and strategic dependencies.
 - [UK Government AI Scenarios 2030](Frameworks/UK-Government-AI-Scenarios-2030.md) - practical policy stress testing and backcasting toolkit.
 
