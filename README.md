@@ -6,7 +6,7 @@
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
-| 53 | 12 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| 55 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
 
 Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
 
@@ -45,6 +45,11 @@ The main goal is to connect AI governance, AI safety, AI threat modeling, red te
 | AI threat landscape | Covert AI-enabled operations, HACCAs, autonomous cyber agents, loss-of-control scenarios, and persistent machine-speed adversaries |
 | Professional certifications | AI security, AI safety, governance, risk, audit, assurance, and adversarial testing credentials |
 | Organizational certifications and assurance | ISO/IEC 42001, CSA STAR for AI, accreditation, registry assurance, and supporting organizational certifications |
+
+## Strategic foresight and national resilience
+
+- [AI Strategic Foresight and National Resilience](AI-Strategic-Foresight/README.md) - 11 curated external sources on AI trajectories, horizon scanning, emerging critical risks, anticipatory governance and strategic dependencies.
+- [UK Government AI Scenarios 2030](Frameworks/UK-Government-AI-Scenarios-2030.md) - practical policy stress testing and backcasting toolkit.
 
 ## Core framework pages
 
