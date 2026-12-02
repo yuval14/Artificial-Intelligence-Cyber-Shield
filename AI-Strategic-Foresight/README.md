@@ -88,6 +88,49 @@ OECD. (2026). *Strategic foresight for future-fit education policy: Internationa
 
 - [AI Scenarios 2030: A Practical Toolkit](../Frameworks/UK-Government-AI-Scenarios-2030.md) - August 2026 companion toolkit. [Official HTML](https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-a-practical-toolkit). Kept at its existing canonical path to avoid duplicate content and broken links.
 
+## Global strategic and technology foresight
+
+The regional discovery list adds 34 provisional records from Singapore, Japan, China, South Korea, Israel and the European Union. ENISA remains a single existing EU entry. These are discovery candidates, not independently verified bibliographic records; confirm original titles, authors, dates and working links before citing. Policy announcements and ongoing research programmes are distinguished from completed scenario studies.
+
+| Region | Source (provisional title) | Type | Horizon | Language |
+| --- | --- | --- | --- | --- |
+| Singapore | [Thinking About Tomorrow: A Handbook for Strategic Foresight](https://www.csf.gov.sg/media-centre/thinking-about-tomorrow/) | Handbook | Not fixed | English |
+| Singapore | [Scenario Planning Plus (SP+)](https://www.csf.gov.sg/our-work/our-approach/) | Methodology | Not fixed | English |
+| Singapore | [Driving Forces 2040 Cards](https://www.csf.gov.sg/media-centre/csf-df-cards/) | Workshop resource | 2040 | English |
+| Singapore | [Driving Forces 2035](https://www.strategygroup.gov.sg/media-centre/publications/driving-forces-cards-2035/) | Workshop resource | 2035 | English |
+| Singapore | [Foresight 2024](https://www.csf.gov.sg/media-centre/foresight-series/) | Research series | Multiple | English |
+| Singapore | [Update to Singapore's National AI Strategy](https://www.mddi.gov.sg/newsroom/update-to-singapore-s-national-ai-strategy--refreshed-priorities-to-harness-ai-for-the-public-good-factsheet/) | Policy | Not fixed | English |
+| Singapore | [What Must Societies Reproduce When Robots Can Do Everything?](https://www.csf.gov.sg/media-centre/what-must-societies-reproduce-when-robots/) | Essay | Not fixed | English |
+| Japan | [12th Science and Technology Foresight Survey - Comprehensive Report](https://www.mext.go.jp/b_menu/houdou/2025/1422310_00001.htm) | Research report | 2050 | Japanese |
+| Japan | [12th Delphi Survey](https://www.mext.go.jp/b_menu/houdou/1332949_00002.htm) | Expert survey | 2055 | Japanese |
+| Japan | [NISTEP Delphi Database](https://delphi-search.nistep.go.jp/) | Database | Multiple | Japanese |
+| Japan | [AI Basic Plan](https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html) | Policy | Not fixed | Japanese / English |
+| China | [China Engineering Science and Technology 2040: Technology Foresight Methodology](https://www.engineering.org.cn/sscae/CN/1160105490430615868) | Research article | 2040 | Chinese |
+| China | [China Engineering Science and Technology 2040](https://www.nsfc.gov.cn/p1/3381/2821/92173.html) | Research programme | 2040 | Chinese |
+| China | [China Engineering Science and Technology 2045](https://www.nsfc.gov.cn/p1/3381/2821/146556.html) | Research programme | 2045 | Chinese |
+| China | [China Engineering Science and Technology 2035](https://www.cae.cn/cae/html/main/col2295/2025-07/02/20250702161243030893545_1.html) | Research series | 2035 | Chinese |
+| China | [Toward 2035: 20 Fundamental Scientific Problems in Artificial Intelligence](https://doi.org/10.3724/j.issn.1000-3045.20260914003) | Research article | 2035 | Chinese |
+| China | [AI+ Action Plan](https://www.miit.gov.cn/xwfb/szyw/art/2025/art_f8bd63905b384841a84e643c1b9455c7.html) | Policy | 2027-2035 | Chinese |
+| China | [AI Trends, Key Challenges and Development Paths During the 15th Five-Year Plan](https://www.sic.gov.cn/sic/608/610/0731/20260731125025324228849_pc.html) | Analysis | 2026-2030 | Chinese |
+| China | [AI-Driven Information Technology System Restructuring and Reconstruction](https://doi.org/10.16418/j.issn.1000-3045.20240919002) | Research article | 2050 | Chinese |
+| South Korea | [Foresight and Future Strategy for S&T](https://www.kistep.re.kr/menu.es?mid=a20201000000) | Institutional methods | Not fixed | English |
+| South Korea | [OECD Reviews of Innovation Policy: Korea 2023](https://www.oecd.org/en/publications/oecd-reviews-of-innovation-policy-korea-2023_bdcf9685-en/full-report/component-8.html) | Policy review | 2045 | English |
+| South Korea | [Science and Technology Future Strategy 2045](https://stip.oecd.org/stip/interactive-dashboards/policy-initiatives/2025%2Fdata%2FpolicyInitiatives%2F99991589) | Policy record | 2045 | English |
+| South Korea | [Korea AI Action Plan](https://www.mofa.go.kr/www/wpge/m_29685/contents.do) | Policy | 2026-2028 | Korean |
+| South Korea | [Blueprint for Korea's Leap to AI G3](https://english.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1037&sCode=eng) | Policy | 2030 | English |
+| Israel | [Beyond the Horizon 2025](https://www.gov.il/en/pages/horizonconference) | Conference resource | 2035 | English |
+| Israel | [The Battle over Access to Artificial Intelligence](https://www.inss.org.il/publication/ai-next-challenge/) | Policy analysis | Not fixed | English |
+| Israel | [National AI Strategic Programme - Knesset presentation](https://main.knesset.gov.il/news/pressreleases/pages/press09072026c.aspx) | Policy announcement | Not fixed | Hebrew |
+| Israel | [National AI Headquarters flagship initiatives](https://www.gov.il/he/pages/spoke-ai040826) | Policy announcement | Not fixed | Hebrew |
+| European Union | [The Futures of Artificial Intelligence](https://doi.org/10.2777/7322666) | Research report | Not verified | English |
+| European Union | [2025 Strategic Foresight Report - Resilience 2.0](https://commission.europa.eu/strategy-and-policy/strategic-foresight/2025-strategic-foresight-report_en) | Foresight report | 2040+ | English |
+| European Union | [Emerging Risks and Opportunities for EU Internal Security](https://publications.jrc.ec.europa.eu/repository/handle/JRC139674) | Research report | Not verified | English |
+| European Union | [Internal Security and Law Enforcement in 2030](https://publications.jrc.ec.europa.eu/repository/handle/JRC142338) | Research report | 2030 | English |
+| European Union | [Global Trends to 2040](https://publications.jrc.ec.europa.eu/repository/handle/JRC137474) | Foresight report | 2040 | English |
+| European Union | [Strategic Foresight](https://commission.europa.eu/strategy-and-policy/strategic-foresight_en) | Institutional methods | Multiple | English |
+
+The interactive catalog supports region filtering and exports verification status. New regional records are not scored in the coverage matrix until reviewed.
+
 ## Using the catalog
 
 Editorial navigation: use the scenario reports to explore alternative futures, the safety report to ground capability and risk assumptions, the foresight toolkits to structure workshops, and the critical-risk and governance publications to inform policy adaptation. Use ENISA and WEF to broaden the discussion beyond AI-specific risks. These are complementary sources, not interchangeable methodologies. No probability or quantitative equivalence between scenario sets is asserted.
