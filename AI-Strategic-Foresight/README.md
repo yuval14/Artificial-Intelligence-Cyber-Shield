@@ -2,6 +2,12 @@
 
 Curated primary-source catalog for strategic foresight, anticipatory governance, AI capability trajectories, emerging critical risks and national resilience. Entries are bibliographic annotations, not new frameworks, predictions, standards or endorsements. Links point to the publishers; no third-party full texts are reproduced.
 
+## Interactive knowledge hub
+
+[Open the interactive Strategic Foresight portal](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/AI-Strategic-Foresight/) (GitHub Pages, when enabled) | [Structured catalog](data/catalog.json)
+
+The portal offers searchable resources and citation export, a glossary and methodology explorer, provisional coverage tags, qualitative scenario comparison, user-defined policy stress testing with evidence records, and a manual horizon scanning register. User assessments are not published evidence; export them before leaving the page. No live monitoring is provided.
+
 ## Key concepts: Forecasting vs. Foresight
 
 The definitions below are paraphrased from established methodological sources; they are not original definitions or verbatim quotations.
