@@ -224,3 +224,7 @@ Organisation for Economic Co-operation and Development. (2019). *OECD principles
 UK AI Security Institute. (2024). *AI safety evaluations*. https://www.aisi.gov.uk/
 
 van Dijke, J. (2026, October 2). *AI Baseline Control Framework (AI BCF)* (Version 1.0). https://aibcf.org/
+
+## Related research reference: PAARA
+
+- [Kumar (2026), PAARA - bibliographic reference](../AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md). Editorial cross-reference; consult the original publication for details.
