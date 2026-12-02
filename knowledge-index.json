@@ -1,5 +1,15 @@
 [
   {
+    "title": "Agent Monitoring and Control Evaluation",
+    "path": "AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md",
+    "group": "AI Agent Security"
+  },
+  {
+    "title": "Agentic Reasoning Security",
+    "path": "AI-Agent-Security/Agentic-Reasoning-Security.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "AI Agent Identity Authorization and Accountability",
     "path": "AI-Agent-Security/AI-Agent-Identity-Authorization-and-Accountability.md",
     "group": "AI Agent Security"
@@ -12,16 +22,6 @@
   {
     "title": "AI Cyber Deception",
     "path": "AI-Agent-Security/AI-Cyber-Deception.md",
-    "group": "AI Agent Security"
-  },
-  {
-    "title": "Agent Monitoring and Control Evaluation",
-    "path": "AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md",
-    "group": "AI Agent Security"
-  },
-  {
-    "title": "Agentic Reasoning Security",
-    "path": "AI-Agent-Security/Agentic-Reasoning-Security.md",
     "group": "AI Agent Security"
   },
   {
@@ -70,6 +70,11 @@
     "group": "AI Project Failure and Success"
   },
   {
+    "title": "AI Strategic Foresight and National Resilience",
+    "path": "AI-Strategic-Foresight/README.md",
+    "group": "AI Strategic Foresight"
+  },
+  {
     "title": "AI Workforce",
     "path": "AI-Workforce/AI-Workforce.md",
     "group": "AI Workforce"
@@ -80,13 +85,18 @@
     "group": "Frameworks"
   },
   {
-    "title": "AI Governance Risk and Assurance Frameworks",
-    "path": "Frameworks/AI-Governance-Risk-and-Assurance-Frameworks.md",
+    "title": "AI for Cyber Defense and Agentic SOC Frameworks",
+    "path": "Frameworks/AI-for-Cyber-Defense-and-Agentic-SOC-Frameworks.md",
     "group": "Frameworks"
   },
   {
     "title": "AI Governance and Assurance",
     "path": "Frameworks/AI-Governance-and-Assurance.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "AI Governance Risk and Assurance Frameworks",
+    "path": "Frameworks/AI-Governance-Risk-and-Assurance-Frameworks.md",
     "group": "Frameworks"
   },
   {
@@ -117,11 +127,6 @@
   {
     "title": "AI Threat Modeling Frameworks",
     "path": "Frameworks/AI-Threat-Modeling-Frameworks.md",
-    "group": "Frameworks"
-  },
-  {
-    "title": "AI for Cyber Defense and Agentic SOC Frameworks",
-    "path": "Frameworks/AI-for-Cyber-Defense-and-Agentic-SOC-Frameworks.md",
     "group": "Frameworks"
   },
   {
@@ -202,6 +207,11 @@
   {
     "title": "UK Government AI Risk Management Toolkit",
     "path": "Frameworks/UK-Government-AI-Risk-Management-Toolkit.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "UK Government AI Scenarios 2030",
+    "path": "Frameworks/UK-Government-AI-Scenarios-2030.md",
     "group": "Frameworks"
   },
   {
