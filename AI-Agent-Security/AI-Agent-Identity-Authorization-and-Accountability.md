@@ -107,3 +107,7 @@ Cisco. (2026). *Agentic identity framework* [White paper]. https://www.cisco.com
 SPIFFE. (n.d.). *SPIFFE overview*. https://spiffe.io/docs/latest/spiffe-about/overview/
 
 Google Agentic Commerce. (n.d.). *Agent Payments Protocol (AP2)*. GitHub. https://github.com/google-agentic-commerce/AP2
+
+## Related research reference: PAARA
+
+- [Kumar (2026), PAARA - bibliographic reference](PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md). Editorial cross-reference; consult the original publication for details.
