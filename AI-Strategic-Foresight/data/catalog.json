@@ -1,0 +1,379 @@
+{
+  "version": "1.0",
+  "reviewed": "2026-12-03",
+  "resources": [
+    {
+      "id": "R1",
+      "title": "AI scenarios 2030: Helping policymakers plan for the future of AI",
+      "year": 2026,
+      "org": "GO-Science",
+      "category": "Scenarios",
+      "url": "https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai",
+      "citation": "Government Office for Science. (2026, June 15). AI scenarios 2030: Helping policymakers plan for the future of AI. https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai",
+      "annotation": "Government foresight report; five scenarios across three capability trajectories, with security, geopolitical, economic and social implications."
+    },
+    {
+      "id": "R2",
+      "title": "Exploring possible AI trajectories through 2030",
+      "year": 2026,
+      "org": "OECD",
+      "category": "Scenarios",
+      "url": "https://doi.org/10.1787/cb41117a-en",
+      "citation": "Hobbs, H., Docherty, D., Aranda, L., Perset, K., Sugimoto, K., & Kierzenkowski, R. (2026). Exploring possible AI trajectories through 2030 (OECD Artificial Intelligence Papers No. 55). OECD Publishing. https://doi.org/10.1787/cb41117a-en",
+      "annotation": "Working paper; four alternative trajectories for AI progress."
+    },
+    {
+      "id": "R3",
+      "title": "International AI Safety Report 2026",
+      "year": 2026,
+      "org": "International AI Safety Report",
+      "category": "Safety",
+      "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+      "citation": "International AI Safety Report. (2026, February 3). International AI Safety Report 2026. https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+      "annotation": "Scientific evidence review of general-purpose AI capabilities and risks; distinct from scenario exercises."
+    },
+    {
+      "id": "R4",
+      "title": "Futures toolkit for policymakers and analysts",
+      "year": 2024,
+      "org": "GO-Science",
+      "category": "Methods",
+      "url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "citation": "Government Office for Science. (2024). Futures toolkit for policymakers and analysts. https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "annotation": "Twelve futures tools, implementation guidance and pathways for policy development."
+    },
+    {
+      "id": "R5",
+      "title": "Futures Toolkit: Resources for government officials",
+      "year": 2026,
+      "org": "GO-Science",
+      "category": "Methods",
+      "url": "https://www.gov.uk/government/collections/futures-toolkit-resources-for-government-officials",
+      "citation": "Government Office for Science. (2026, September 22). Futures Toolkit: Resources for government officials [Updated collection]. https://www.gov.uk/government/collections/futures-toolkit-resources-for-government-officials",
+      "annotation": "Facilitator guides and worksheets for horizon scanning, driver mapping, scenarios, windtunnelling, backcasting and roadmapping."
+    },
+    {
+      "id": "R6",
+      "title": "Strategic foresight toolkit for resilient public policy: A comprehensive foresight methodology to support sustainable and future-ready public policy",
+      "year": 2025,
+      "org": "OECD",
+      "category": "Methods",
+      "url": "https://doi.org/10.1787/bcdd9304-en",
+      "citation": "OECD. (2025). Strategic foresight toolkit for resilient public policy: A comprehensive foresight methodology to support sustainable and future-ready public policy. OECD Publishing. https://doi.org/10.1787/bcdd9304-en",
+      "annotation": "Five-step process and 25 hypothetical disruptions across 2030-2050; includes facilitation guidance."
+    },
+    {
+      "id": "R7",
+      "title": "Assessing potential future artificial intelligence risks, benefits and policy imperatives",
+      "year": 2024,
+      "org": "OECD",
+      "category": "Risk",
+      "url": "https://doi.org/10.1787/3f4e3dfb-en",
+      "citation": "OECD. (2024). Assessing potential future artificial intelligence risks, benefits and policy imperatives (OECD Artificial Intelligence Papers No. 27). OECD Publishing. https://doi.org/10.1787/3f4e3dfb-en",
+      "annotation": "Expert-informed policy paper identifying ten priority benefits, risks and policy imperatives, including cyber misuse, critical-system incidents and concentration of power."
+    },
+    {
+      "id": "R8",
+      "title": "Framework on management of emerging critical risks",
+      "year": 2024,
+      "org": "OECD",
+      "category": "Risk",
+      "url": "https://doi.org/10.1787/2f2eddd8-en",
+      "citation": "OECD. (2024). Framework on management of emerging critical risks (OECD Public Governance Policy Papers No. 49). OECD Publishing. https://doi.org/10.1787/2f2eddd8-en",
+      "annotation": "Seven-step process for risk identification, assessment, information sharing, maturity and gap assessment, recommendations, exercises, adaptable plans and implementation."
+    },
+    {
+      "id": "R9",
+      "title": "Framework for anticipatory governance of emerging technologies",
+      "year": 2024,
+      "org": "OECD",
+      "category": "Governance",
+      "url": "https://doi.org/10.1787/0248ead5-en",
+      "citation": "OECD. (2024). Framework for anticipatory governance of emerging technologies (OECD Science, Technology and Industry Policy Papers No. 165). OECD Publishing. https://doi.org/10.1787/0248ead5-en",
+      "annotation": "Five interdependent elements: values, foresight and assessment, stakeholder engagement, adaptive regulation and international cooperation."
+    },
+    {
+      "id": "R10",
+      "title": "Foresight cybersecurity threats for 2030: Update",
+      "year": 2024,
+      "org": "ENISA",
+      "category": "Cyber threats",
+      "url": "https://doi.org/10.2824/349493",
+      "citation": "European Union Agency for Cybersecurity. (2024). Foresight cybersecurity threats for 2030: Update. https://doi.org/10.2824/349493",
+      "annotation": "Cybersecurity foresight assessment updating the earlier threat study. https://www.enisa.europa.eu/sites/default/files/2024-11/Foresight%20Cybersecurity%20Threats%20for%202030-Update-fullreport_en_0.pdf. CC BY 4.0 unless otherwise indicated."
+    },
+    {
+      "id": "R11",
+      "title": "Four futures for the new economy: Geoeconomics and technology in 2030",
+      "year": 2025,
+      "org": "WEF",
+      "category": "Resilience",
+      "url": "https://www.weforum.org/publications/four-futures-for-the-new-economy-geoeconomics-and-technology-in-2030",
+      "citation": "World Economic Forum. (2025, December 16). Four futures for the new economy: Geoeconomics and technology in 2030. https://www.weforum.org/publications/four-futures-for-the-new-economy-geoeconomics-and-technology-in-2030",
+      "annotation": "Four scenarios based on geopolitical stability and technology adoption; relevant to supply-chain dependencies, fragmentation and resilience."
+    },
+    {
+      "id": "R12",
+      "title": "AI Scenarios 2030: A Practical Toolkit",
+      "year": 2026,
+      "org": "GO-Science",
+      "category": "Methods",
+      "url": "https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-a-practical-toolkit",
+      "citation": "Government Office for Science. (2026, August). AI scenarios 2030: A practical toolkit. UK Government.",
+      "annotation": "Scenario workshops, policy stress testing, backcasting and unexpected shocks."
+    }
+  ],
+  "terms": [
+    [
+      "Forecasting",
+      "Estimate future outcomes using evidence and assumptions",
+      "Hyndman & Athanasopoulos (2018)",
+      "https://otexts.robjhyndman.com/fpp2/intro.html",
+      "Assessment",
+      "Estimates and uncertainty ranges"
+    ],
+    [
+      "Strategic foresight",
+      "Systematic exploration of alternative plausible futures",
+      "OECD (2025)",
+      "https://doi.org/10.1787/bcdd9304-en",
+      "Assessment",
+      "Strategic implications"
+    ],
+    [
+      "Futures thinking",
+      "Broad orientation toward alternative future possibilities",
+      "OECD (2026)",
+      "https://www.oecd.org/en/publications/strategic-foresight-for-future-fit-education-policy_9b622903-en/full-report/glossary-of-strategic-foresight-terms_823a8a0c.html",
+      "Assessment",
+      "Alternative possibilities"
+    ],
+    [
+      "Horizon scanning",
+      "Systematic collection of early evidence of emerging change",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "Detection",
+      "Emerging trends and signals"
+    ],
+    [
+      "Weak signals",
+      "Preliminary indications whose eventual significance remains unclear",
+      "OECD (2026)",
+      "https://www.oecd.org/en/publications/strategic-foresight-for-future-fit-education-policy_9b622903-en/full-report/glossary-of-strategic-foresight-terms_823a8a0c.html",
+      "Detection",
+      "Early indications"
+    ],
+    [
+      "Scenario planning",
+      "Construction of contrasting future narratives to examine implications",
+      "OECD (n.d.)",
+      "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
+      "Assessment",
+      "Alternative narratives"
+    ],
+    [
+      "Anticipatory governance",
+      "Institutional capacity to prepare for and adapt to change",
+      "OECD (2026)",
+      "https://www.oecd.org/en/publications/strategic-foresight-for-future-fit-education-policy_9b622903-en/full-report/glossary-of-strategic-foresight-terms_823a8a0c.html",
+      "Planning",
+      "Adaptive institutions"
+    ],
+    [
+      "Policy stress testing (windtunnelling)",
+      "Testing strategic options under contrasting external conditions",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "Testing",
+      "Gaps and adaptations"
+    ],
+    [
+      "Backcasting",
+      "Working backward from a desired future to identify required actions",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "Planning",
+      "Actions toward preferred future"
+    ],
+    [
+      "Roadmapping",
+      "Sequencing milestones and inputs toward a strategic objective",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "Planning",
+      "Milestones and inputs"
+    ]
+  ],
+  "dimensions": [
+    "Capability",
+    "Distribution and model access",
+    "Security",
+    "Adoption",
+    "Labour displacement",
+    "Global cooperation"
+  ],
+  "scenarios": [
+    [
+      "Slow Burn",
+      "Human-level digital workflows; weaker key cognitive tasks",
+      "Not specified in summary",
+      "Legal, social and safety constraints",
+      "Wide use; limited autonomy",
+      "Contained to certain roles and sectors",
+      "China increasingly competitive with US"
+    ],
+    [
+      "Open Frontier",
+      "Human-level digital workflows; weaker key cognitive tasks",
+      "Narrower open/closed-weight gap; wider competition",
+      "Offense generally outpaces defense",
+      "Broad economic opportunity",
+      "Not specified in summary",
+      "China leads supply outside US and Europe"
+    ],
+    [
+      "Augmented Growth",
+      "Most remote-worker tasks automated",
+      "Compute constraints",
+      "Shared safety standards; compliance hard to verify",
+      "Humans in loop for most tasks",
+      "Some displacement; new jobs",
+      "Allies align on safety standards"
+    ],
+    [
+      "Transformation Economy",
+      "Most remote-worker tasks automated from 2029",
+      "Growing UK dependence on US",
+      "Generally safe systems",
+      "Rapid, uneven integration",
+      "Large proportions of cognitive workers displaced",
+      "Shifts in relative economic power"
+    ],
+    [
+      "Take-Off",
+      "Outperforms experts at virtually all cognitive tasks",
+      "US controls access; China close behind",
+      "Safety deprioritised; concealed goals and severe harm risks",
+      "Accelerated adoption; control over critical systems",
+      "Not specified in summary",
+      "US-China arms race"
+    ]
+  ],
+  "coverage": [
+    [
+      "R1",
+      2,
+      0,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      "R4",
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      "R2",
+      2,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "R6",
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      "R8",
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      "R9",
+      1,
+      1,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      "R3",
+      0,
+      0,
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      "R10",
+      1,
+      2,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      "R11",
+      2,
+      0,
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      "R12",
+      2,
+      0,
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "coverageDimensions": [
+    "Scenarios",
+    "Horizon scanning",
+    "Stress testing",
+    "Risk",
+    "Resilience",
+    "Governance"
+  ],
+  "coverageStatus": "Provisional editorial navigation tags based on existing catalog descriptions; not a validated source-by-source content audit.",
+  "scenarioSource": "R12",
+  "policies": [
+    "National Cyber Defense",
+    "Critical Infrastructure Protection",
+    "Agentic SOC Adoption",
+    "AI Supply Chain Security",
+    "Human Oversight"
+  ],
+  "ratings": [
+    "Not assessed",
+    "Green - minimal changes",
+    "Yellow - some adjustments",
+    "Amber - significant measures",
+    "Red - major redesign"
+  ]
+}
