@@ -54,6 +54,8 @@ This qualitative toolkit does not establish scenario probabilities, quantitative
 
 Government Office for Science. (2026, August). *AI scenarios 2030: A practical toolkit*. UK Government.
 
-Official publications portal: https://www.gov.uk/official-documents
+Official toolkit: https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-a-practical-toolkit
+
+Companion report and related sources: [AI Strategic Foresight and National Resilience](../AI-Strategic-Foresight/README.md).
 
 Licence: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
