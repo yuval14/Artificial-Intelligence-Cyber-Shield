@@ -22,6 +22,12 @@ The definitions below are paraphrased from established methodological sources; t
 
 The approaches are complementary: forecasts can inform scenario assumptions, while foresight can test their robustness. Do not treat scenario narratives as probabilistic forecasts without a defensible estimation method (OECD, 2025, 2026).
 
+### Conceptual illustration
+
+![Forecasting vs. Strategic Foresight - conceptual comparison](forecasting-vs-foresight-conceptual.svg)
+
+*Conceptual illustration: forecasting focuses on estimating expected outcomes, whereas foresight explores a space of alternative futures. This diagram does not represent quantitative data. The planning horizons are illustrative, not fixed methodological limits.*
+
 ### Related terminology
 
 | Term | Working definition (paraphrased) | Source |
