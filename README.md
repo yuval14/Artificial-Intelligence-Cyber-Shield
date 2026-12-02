@@ -6,7 +6,7 @@
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
-| 55 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| 56 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
 
 Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
 
@@ -54,6 +54,8 @@ The main goal is to connect AI governance, AI safety, AI threat modeling, red te
 - [UK Government AI Scenarios 2030](Frameworks/UK-Government-AI-Scenarios-2030.md) - practical policy stress testing and backcasting toolkit.
 
 ## Core framework pages
+
+Related research: [PAARA - bibliographic reference](AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md) (agent authorization and retrieval security).
 
 | Page | Focus |
 | --- | --- |
