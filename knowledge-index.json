@@ -30,6 +30,11 @@
     "group": "AI Agent Security"
   },
   {
+    "title": "PAARA - Permission-Aware Retrieval and Agent Risk Assessment",
+    "path": "AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "Prompt Injection Defenses",
     "path": "AI-Agent-Security/Prompt-Injection-Defenses.md",
     "group": "AI Agent Security"
