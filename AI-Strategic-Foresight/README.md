@@ -2,6 +2,24 @@
 
 Curated primary-source catalog for strategic foresight, anticipatory governance, AI capability trajectories, emerging critical risks and national resilience. Entries are bibliographic annotations, not new frameworks, predictions, standards or endorsements. Links point to the publishers; no third-party full texts are reproduced.
 
+## Key concepts: Forecasting vs. Foresight
+
+**Forecasting** estimates the likelihood or expected value of a particular future outcome using available evidence, historical data, patterns and explicit assumptions. It commonly supports short- to medium-term decisions (illustratively, up to about three years).
+
+**Foresight (strategic foresight)** systematically explores multiple possible futures, including low-plausibility, nonlinear and unprecedented developments. It commonly supports medium- to long-term strategic decisions (illustratively, five to ten years or longer). Its purpose is preparedness rather than prediction.
+
+| Dimension | Forecasting | Foresight |
+| --- | --- | --- |
+| Core question | What is likely to happen? | What could happen, and how should we prepare? |
+| Evidence | Historical observations, current data and model assumptions | Trends, weak signals, drivers, discontinuities and critical uncertainties |
+| Methods | Statistical models, time series, expert judgment and probabilistic estimation | Horizon scanning, scenarios, policy stress testing and backcasting |
+| Outputs | Estimates, predictions and uncertainty intervals where applicable | Alternative futures, strategic implications, robust actions and contingencies |
+| Cybersecurity example | Estimate ransomware incident volumes next year | Explore how autonomous offensive AI might reshape national cyber defense by 2035 |
+
+The time horizons above are illustrative editorial guidance, not standardized definitions or fixed methodological limits. Forecasting can address long horizons, and foresight can address short horizons. The approaches complement each other: forecasts can inform scenario assumptions, while foresight can expose the limits of those assumptions. Scenarios are not forecasts and should not be assigned probabilities without a defensible method.
+
+Methodological references: [GO-Science Futures Toolkit (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts), [OECD Strategic Foresight Toolkit (2025)](https://doi.org/10.1787/bcdd9304-en), and [AI Scenarios 2030 practical toolkit](../Frameworks/UK-Government-AI-Scenarios-2030.md).
+
 ## AI scenarios and capability trajectories
 
 1. Government Office for Science. (2026, June 15). *AI scenarios 2030: Helping policymakers plan for the future of AI*. [GOV.UK](https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai). Government foresight report; five scenarios across three capability trajectories, with security, geopolitical, economic and social implications.
