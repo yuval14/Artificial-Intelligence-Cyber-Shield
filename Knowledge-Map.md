@@ -39,6 +39,10 @@ This index reflects the research documents present at the time of creation. It e
 
 - [Why AI Projects Fail and How They Succeed](AI-Project-Failure-and-Success/Why-AI-Projects-Fail-and-How-They-Succeed.md)
 
+## AI Strategic Foresight
+
+- [AI Strategic Foresight and National Resilience](AI-Strategic-Foresight/README.md)
+
 ## AI Workforce
 
 - [AI Workforce](AI-Workforce/AI-Workforce.md)
@@ -71,6 +75,8 @@ This index reflects the research documents present at the time of creation. It e
 - [PALO Framework](Frameworks/PALO-Framework.md)
 - [Queensland Government FAIRA](Frameworks/Queensland-Government-FAIRA.md)
 - [UK Government AI Risk Management Toolkit](Frameworks/UK-Government-AI-Risk-Management-Toolkit.md)
+
+- [UK Government AI Scenarios 2030](Frameworks/UK-Government-AI-Scenarios-2030.md)
 
 ## Organizational Certifications
 
