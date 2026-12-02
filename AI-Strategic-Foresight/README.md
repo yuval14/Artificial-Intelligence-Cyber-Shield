@@ -4,21 +4,50 @@ Curated primary-source catalog for strategic foresight, anticipatory governance,
 
 ## Key concepts: Forecasting vs. Foresight
 
-**Forecasting** estimates the likelihood or expected value of a particular future outcome using available evidence, historical data, patterns and explicit assumptions. It commonly supports short- to medium-term decisions (illustratively, up to about three years).
+The definitions below are paraphrased from established methodological sources; they are not original definitions or verbatim quotations.
 
-**Foresight (strategic foresight)** systematically explores multiple possible futures, including low-plausibility, nonlinear and unprecedented developments. It commonly supports medium- to long-term strategic decisions (illustratively, five to ten years or longer). Its purpose is preparedness rather than prediction.
+**Forecasting:** Estimating future outcomes from available evidence, including historical observations, statistical models and relevant knowledge about future events. Forecasts may express expected values, probabilities or uncertainty ranges (Hyndman & Athanasopoulos, 2018; OECD, 2026).
 
-| Dimension | Forecasting | Foresight |
+**Strategic foresight:** A systematic exploration of alternative plausible futures and their implications for present decisions. It addresses uncertainty, discontinuities and nonlinear change rather than seeking to predict one outcome (European Commission, n.d.; OECD, n.d., 2025, 2026). Foresight can also examine low-plausibility disruptions when relevant to preparedness.
+
+| Dimension | Forecasting | Strategic foresight |
 | --- | --- | --- |
 | Core question | What is likely to happen? | What could happen, and how should we prepare? |
-| Evidence | Historical observations, current data and model assumptions | Trends, weak signals, drivers, discontinuities and critical uncertainties |
-| Methods | Statistical models, time series, expert judgment and probabilistic estimation | Horizon scanning, scenarios, policy stress testing and backcasting |
-| Outputs | Estimates, predictions and uncertainty intervals where applicable | Alternative futures, strategic implications, robust actions and contingencies |
-| Cybersecurity example | Estimate ransomware incident volumes next year | Explore how autonomous offensive AI might reshape national cyber defense by 2035 |
+| Evidence | Historical observations, current evidence and explicit assumptions | Trends, emerging signals, drivers and critical uncertainties |
+| Methods | Statistical estimation, time series and expert judgment | Horizon scanning, scenario planning, stress testing and backcasting |
+| Outputs | Estimates, predictions and uncertainty intervals where appropriate | Alternative futures, implications, robust actions and contingencies |
+| Illustrative cyber example | Estimate ransomware incident volumes next year | Explore how autonomous offensive AI might reshape national cyber defense by 2035 |
 
-The time horizons above are illustrative editorial guidance, not standardized definitions or fixed methodological limits. Forecasting can address long horizons, and foresight can address short horizons. The approaches complement each other: forecasts can inform scenario assumptions, while foresight can expose the limits of those assumptions. Scenarios are not forecasts and should not be assigned probabilities without a defensible method.
+**Planning horizons (editorial guidance):** Short-to-medium-term forecasting may use horizons of up to approximately three years; medium-to-long-term foresight may use five to ten years or longer. These are suggested planning windows for this repository, not universal definitions or limits established by the cited sources. The appropriate horizon depends on the question, evidence and decision cycle. Forecasting can support long-term decisions, and foresight can address near-term uncertainty.
 
-Methodological references: [GO-Science Futures Toolkit (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts), [OECD Strategic Foresight Toolkit (2025)](https://doi.org/10.1787/bcdd9304-en), and [AI Scenarios 2030 practical toolkit](../Frameworks/UK-Government-AI-Scenarios-2030.md).
+The approaches are complementary: forecasts can inform scenario assumptions, while foresight can test their robustness. Do not treat scenario narratives as probabilistic forecasts without a defensible estimation method (OECD, 2025, 2026).
+
+### Related terminology
+
+| Term | Working definition (paraphrased) | Source |
+| --- | --- | --- |
+| Futures thinking | Broad orientation toward alternative future possibilities | OECD (2026) |
+| Horizon scanning | Systematic collection of early evidence of emerging change | Government Office for Science (2024) |
+| Weak signals | Preliminary indications whose eventual significance remains unclear | OECD (2026) |
+| Scenario planning | Construction of contrasting future narratives to examine implications | OECD (n.d.) |
+| Anticipatory governance | Institutional capacity to prepare for and adapt to change | OECD (2026) |
+| Policy stress testing (windtunnelling) | Testing strategic options under contrasting external conditions | Government Office for Science (2024) |
+| Backcasting | Working backward from a desired future to identify required actions | Government Office for Science (2024) |
+| Roadmapping | Sequencing milestones and inputs toward a strategic objective | Government Office for Science (2024) |
+
+### Terminology references
+
+European Commission. (n.d.). *Strategic foresight*. Retrieved December 3, 2026, from https://commission.europa.eu/strategy-and-policy/strategic-foresight_en
+
+Government Office for Science. (2024). *The Futures Toolkit*. GOV.UK. https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html
+
+Hyndman, R. J., & Athanasopoulos, G. (2018). *Forecasting: Principles and practice* (2nd ed.). OTexts. https://otexts.robjhyndman.com/fpp2/intro.html
+
+OECD. (n.d.). *Strategic foresight*. Retrieved December 3, 2026, from https://www.oecd.org/en/about/programmes/strategic-foresight.html
+
+OECD. (2025). *Strategic foresight toolkit for resilient public policy: A comprehensive foresight methodology to support sustainable and future-ready public policy*. https://doi.org/10.1787/bcdd9304-en
+
+OECD. (2026). *Strategic foresight for future-fit education policy: International experiences and lessons learned* (Annex B, Glossary of strategic foresight terms). https://www.oecd.org/en/publications/strategic-foresight-for-future-fit-education-policy_9b622903-en/full-report/glossary-of-strategic-foresight-terms_823a8a0c.html
 
 ## AI scenarios and capability trajectories
 
