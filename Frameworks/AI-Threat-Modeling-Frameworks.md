@@ -175,3 +175,7 @@ Phuong, M., Jenner, E., Simon, L., Ho, L., Shah, R., Farquhar, S., & Coull, S. (
 Shostack, A. (2014). *Threat modeling: Designing for security*. Wiley.
 
 UcedaVelez, T., & Morana, M. M. (2015). *Risk centric threat modeling: Process for attack simulation and threat analysis*. Wiley.
+
+## Related research reference: PAARA
+
+- [Kumar (2026), PAARA - bibliographic reference](../AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md). Editorial cross-reference; consult the original publication for details.
