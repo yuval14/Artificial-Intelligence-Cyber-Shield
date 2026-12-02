@@ -52,3 +52,7 @@ Haghighian, M. (2026). *MLSecOps practical reference guide* [Practical guide]. Z
 National Security Agency. (2025, May 22). *NSA's AISC releases joint guidance on the risks and best practices in AI data security* [Press release]. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4192332/nsas-aisc-releases-joint-guidance-on-the-risks-and-best-practices-in-ai-data-se/
 
 **Editorial note:** This is a curated resource description, not a reproduction of the original guide. The source's detailed controls and maturity claims should be checked against its latest version.
+
+## Related research reference: PAARA
+
+- [Kumar (2026), PAARA - bibliographic reference](../AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md). Editorial cross-reference; consult the original publication for details.
