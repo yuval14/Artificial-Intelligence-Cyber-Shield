@@ -6,7 +6,7 @@
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
-| 56 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| 57 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
 
 Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
 
@@ -103,6 +103,7 @@ Related research: [PAARA - bibliographic reference](AI-Agent-Security/PAARA-Perm
 | [CETaS Behavioural Assurance of Agentic AI](Frameworks/CETaS-Behavioural-Assurance-of-Agentic-AI.md) | Research model for deployment behavior, access, authority, trust, and organizational oversight |
 | [FAR.AI Persuasion Undermining Control](Frameworks/FAR-AI-Persuasion-Undermining-Control.md) | Research framework for influence on human control decisions; preliminary expert evidence |
 | [Apollo Embedded Evaluations](Frameworks/AI-Governance-and-Assurance.md#apollo-research-embedded-evaluations-for-scheming) | Proposal for claim-based independent assessment and explicit evidence-access limitations |
+| [Agent Management Science](AI-Agent-Security/Agent-Management-Science.md) | Official ASRI research blog on agent coordination, groupthink, team structure, and evaluation; preliminary experiments |
 
 ## Agent Deception and Monitoring Research
 

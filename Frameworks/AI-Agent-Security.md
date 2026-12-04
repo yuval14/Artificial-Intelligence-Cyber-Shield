@@ -315,3 +315,7 @@ Yang, Y., Zheng, X., Wu, H., Cheng, H., Shi, X., Guo, J., Yang, B., Zhou, Y., Wu
 ## Related research reference: PAARA
 
 - [Kumar (2026), PAARA - bibliographic reference](../AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md). Editorial cross-reference; consult the original publication for details.
+
+## Related research reference: Agent Management Science
+
+- [Lattimer et al. (2026), Agent Management Science - official research reference](../AI-Agent-Security/Agent-Management-Science.md). ASRI research blog on agent organization, communication, and evaluation, with preliminary experiments and supporting code.

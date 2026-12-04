@@ -1,5 +1,10 @@
 [
   {
+    "title": "Agent Management Science - Official Research Reference",
+    "path": "AI-Agent-Security/Agent-Management-Science.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "Agent Monitoring and Control Evaluation",
     "path": "AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md",
     "group": "AI Agent Security"

@@ -8,6 +8,7 @@ This index reflects the research documents present at the time of creation. It e
 
 ## AI Agent Security
 
+- [Agent Management Science - official research reference](AI-Agent-Security/Agent-Management-Science.md)
 - [PAARA - research reference](AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md)
 
 - [Agentic Reasoning Security](AI-Agent-Security/Agentic-Reasoning-Security.md)
