@@ -105,6 +105,10 @@ Related research: [PAARA - bibliographic reference](AI-Agent-Security/PAARA-Perm
 | [Apollo Embedded Evaluations](Frameworks/AI-Governance-and-Assurance.md#apollo-research-embedded-evaluations-for-scheming) | Proposal for claim-based independent assessment and explicit evidence-access limitations |
 | [Agent Management Science](AI-Agent-Security/Agent-Management-Science.md) | Official ASRI research blog on agent coordination, groupthink, team structure, and evaluation; preliminary experiments |
 
+## Agentic Software Supply Chain Security
+
+- [Agent OSS Dependency Policy](AI-Agent-Security/Agent-OSS-Dependency-Policy.md) - external open-source guidance for dependency selection and installation by coding agents; limited enforcement and no reported agent evaluation results.
+
 ## Agent Deception and Monitoring Research
 
 Selected pages reviewed on 2026-10-16 distinguish peer-reviewed papers, preprints, preliminary experiments, and assessment proposals.
