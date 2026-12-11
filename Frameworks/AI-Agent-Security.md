@@ -27,6 +27,7 @@ This page lists frameworks, control patterns, and security principles for AI age
 | 13 | Kexin Chu | [Layered Attack Surface Model (LASM)](Layered-Attack-Surface-Model-LASM.md) | Map agent threats by seven architectural layers and four temporal classes | 2026 | Public preprint | Cross-layer threat modeling, control placement, ABOM, and long-horizon evaluation |
 | 14 | Institute for AI Policy and Strategy | Detecting Offensive Cyber Agents: A Detection-in-Depth Approach | Add agent identifiers, agent honeypots, AI-assisted alert triage, standardized agentic alerts, and provider/cloud threat exchange | 2026 | Public research | Detection and disruption of hostile autonomous cyber agents |
 | 15 | AAF reference implementation | [Accountable Agents Framework](https://github.com/dazzaji/AAF_OSFI) | Cryptographic agent identity, principal binding, transaction approval, revocation and accountability | 2026 | Apache-2.0 experimental pilot | Agent IAM and transaction accountability |
+| 16 | ASD's ACSC, CISA, NSA, Canadian Centre for Cyber Security, NCSC-NZ and NCSC-UK | [Careful adoption of agentic AI services](https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services) | Start with well-defined, low-risk tasks, limit agent privileges and continuously monitor actions under human oversight | May 1, 2026 (updated December 11, 2026) | Public guidance | Assess whether to deploy agents in government, industry and critical infrastructure |
 
 ## NIST agent identity guidance
 
@@ -277,6 +278,8 @@ The Cyber Security Agency of Singapore's [Security Assessment Handbook for Agent
 ## APA 7 references
 
 dazzaji. (2026). *Accountable Agents Framework reference implementation* [Computer software]. GitHub. https://github.com/dazzaji/AAF_OSFI
+
+Australian Signals Directorate's Australian Cyber Security Centre, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre (New Zealand), & National Cyber Security Centre (United Kingdom). (2026, December 11). *Careful adoption of agentic AI services*. https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services
 
 Australian Signals Directorate. (2026, September 11). *Agentic AI harnesses*. https://www.cyber.gov.au/publication/agentic-ai-harnesses
 
