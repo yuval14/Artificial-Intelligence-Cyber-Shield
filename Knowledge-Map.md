@@ -73,6 +73,7 @@ This index reflects the research documents present at the time of creation. It e
 - [Google DeepMind Frontier Safety Framework](Frameworks/Google-DeepMind-Frontier-Safety-Framework.md)
 - [Layered Attack Surface Model LASM](Frameworks/Layered-Attack-Surface-Model-LASM.md)
 - [MLSecOps Practical Reference Guide](Frameworks/MLSecOps-Practical-Reference-Guide.md)
+- [NIST IR 8605 COSIS Control Overlays](Frameworks/NIST-IR-8605-COSIS-Control-Overlays.md)
 - [NIST TEVV Athlon Framework](Frameworks/NIST-TEVV-Athlon-Framework.md)
 - [OWASP State of Agentic AI Security and Governance](Frameworks/OWASP-State-of-Agentic-AI-Security-and-Governance.md)
 - [PALO Framework](Frameworks/PALO-Framework.md)
