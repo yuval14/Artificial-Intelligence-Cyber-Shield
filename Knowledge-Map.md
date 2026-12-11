@@ -20,6 +20,10 @@ This index reflects the research documents present at the time of creation. It e
 - [Context Bombs and AI Deception](AI-Agent-Security/Context-Bombs-and-AI-Deception.md)
 - [Prompt Injection Defenses](AI-Agent-Security/Prompt-Injection-Defenses.md)
 
+## AI Control, Containment and Recursive Self-Improvement
+
+- [Multilingual literature hub - 13 reviewed sources](AI-Control-Containment/README.md)
+
 ## AI Free Courses
 
 - [AI Free Courses](AI-Free-Courses/AI-Free-Courses.md)
