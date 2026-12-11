@@ -1,5 +1,9 @@
 # AI Governance and Assurance Frameworks
 
+## Recursive self-improvement governance (SaferAI, December 2026)
+
+[When AI Checks AI: A Governance Structure for Recursive Self-Improvement](SaferAI-When-AI-Checks-AI-RSI-Governance.md) proposes a 17-element oversight structure with 13 requirements covering action gateways, independent cross-provider monitoring, risk-tiered authorization, tamper-evident records and external oversight. Its five incident walkthroughs are hypothetical; this is a research proposal, not a deployed or validated standard.
+
 This page maps AI governance, assurance, safety, cybersecurity, responsibility, and quantitative risk frameworks that can help organizations design, deploy, evaluate, monitor, and audit AI systems.
 
 ## Framework comparison
