@@ -46,6 +46,10 @@ The main goal is to connect AI governance, AI safety, AI threat modeling, red te
 | Professional certifications | AI security, AI safety, governance, risk, audit, assurance, and adversarial testing credentials |
 | Organizational certifications and assurance | ISO/IEC 42001, CSA STAR for AI, accreditation, registry assurance, and supporting organizational certifications |
 
+## AI control, containment and recursive self-improvement
+
+[Multilingual research hub (13 reviewed sources, December 2026)](AI-Control-Containment/README.md) - national guidance, technical agent containment, monitoring efficacy, meaningful human oversight, multi-agent governance and recursive self-improvement. Source types and research limitations are recorded explicitly.
+
 ## Strategic foresight and national resilience
 
 [Open the interactive Strategic Foresight knowledge hub](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/AI-Strategic-Foresight/) (GitHub Pages, when enabled).
