@@ -61,6 +61,60 @@ OECD. (2025). *Strategic foresight toolkit for resilient public policy: A compre
 
 OECD. (2026). *Strategic foresight for future-fit education policy: International experiences and lessons learned* (Annex B, Glossary of strategic foresight terms). https://www.oecd.org/en/publications/strategic-foresight-for-future-fit-education-policy_9b622903-en/full-report/glossary-of-strategic-foresight-terms_823a8a0c.html
 
+## Institutionalising Strategic Foresight for National Resilience
+
+**Primary source:** European Commission, Joint Research Centre (JRC), *From mindset to action: A handbook for future-oriented policymaking* (2026, JRC147831; [official DOI](https://doi.org/10.2760/9966708)). This is a public-sector policymaking handbook, **not** an AI-specific risk assessment or a cybersecurity standard. Its governance methods are potentially transferable to national AI, cyber and emerging-technology strategy, but those adaptations are editorial proposals rather than findings of the handbook.
+
+### From foresight exercises to sustained decision-making
+
+The JRC handbook distinguishes the use of foresight methods in individual policy decisions from the **institutionalisation** of future-oriented policymaking: embedding longer-term questions into recurring policymaking procedures, budgets, evaluation, professional capacity and public accountability. It emphasises context-sensitive, iterative implementation rather than a universal organisational model or a one-off foresight report (Introduction, pp. 9-17; Chapters 3-4, pp. 75-147).
+
+The handbook presents **five complementary roles**, not necessarily five separate job positions:
+
+| Handbook role | Institutional contribution | Illustrative national cyber / AI adaptation (editorial) |
+| --- | --- | --- |
+| Policymaker | Brings future-oriented evidence into ordinary policy choices and impact assessments | Require explicit alternative futures and assumptions in cyber/AI policy briefs |
+| Architect | Connects foresight to mandates, structures, decision rules, reporting and scrutiny | Establish a responsible coordinating function and integrate scenario tests into national strategy and budget review |
+| Capacity builder | Embeds competencies in training, communities of practice and leadership development | Train regulators, incident planners, procurement professionals and senior leaders to use foresight methods |
+| Connector | Builds ongoing ties across institutions, sectors and civil society | Create recurring government-industry-academia-civil-society foresight forums |
+| Changemaker | Builds public legitimacy and cross-party support for long-term decisions | Communicate trade-offs, intergenerational consequences and continuity requirements |
+
+These roles are described in the handbook (pp. 15-21), with detailed actions in Chapters 2-4.
+
+### Implementation pathway - three handbook maps
+
+1. **Map 1 - Enhance policymaking (pp. 70-74):** Define a live decision, why the long term matters, the policy-cycle stage, appropriate foresight tools, participants and observable success criteria.
+2. **Map 2 - Institutionalise within a unit or organisation (pp. 94-101):** Compare present and desired structures, incentives, capabilities and culture; identify gaps, a transition plan and accountability.
+3. **Map 3 - Build the broader ecosystem (pp. 131-147):** Map the current stakeholder network, a desired future network and concrete transition actions, including who is responsible for maintaining links and tracking outcomes.
+
+For a national cyber or AI programme, begin with one policy question (for example, resilience of critical services under different autonomy trajectories), then formalise its assumptions review, link the findings to budget and procurement decisions, and expand into cross-sector coordination. This is an **illustrative application**, not a prescribed JRC sequence for cybersecurity.
+
+### Transferable foresight practices
+
+The handbook groups **15 foresight tools** in its overview table (p. 36), including horizon scanning, megatrends, assumption testing, systems mapping, futures wheels, scenario building, three horizons, backcasting, wind-tunnelling and future checks. It also identifies **seven policymaking actions** (pp. 30-34): understand change; anticipate crises; co-create visions; strengthen evidence; analyse trade-offs; set priorities and align resources; and tackle complex issues.
+
+For AI and cyber policy, possible applications include monitoring weak signals in autonomous capability development, stress-testing dependencies under alternative technology futures, tracking second- and third-order disruptions, and assessing cross-border and intergenerational impacts. Evidence of what might happen must remain separate from probability estimates and policy preferences.
+
+### Proposed institutional maturity review (editorial - not a JRC score)
+
+Use the following **qualitative review questions** as an optional local diagnostic. The JRC handbook does **not** publish this five-dimension maturity model, numerical maturity levels or validated cybersecurity benchmarks.
+
+| Proposed assessment dimension | Review question | Potential evidence |
+| --- | --- | --- |
+| Decision integration | Do alternative futures and explicit assumptions influence actual decisions? | Decision briefs, impact assessments, documented changes |
+| Organisational anchoring | Are ownership, mandates and recurring review cycles clear? | Terms of reference, reporting schedules, governance records |
+| Skills and continuity | Can staff and leaders repeat the methods despite turnover? | Training records, guidance, communities of practice |
+| Ecosystem connections | Are government, academia, industry and civil society linked to decisions? | Recurring forums, documented responses to external input |
+| Adaptive accountability | Are signals, budgets, outcomes and scenario assumptions periodically reconsidered? | Indicators, reassessment triggers, revisions and audits |
+
+**Interpretation:** Report each dimension as *not evidenced*, *partially evidenced* or *routinely evidenced*, with documentary justification; these are proposed descriptive labels, not an official JRC scale. Avoid aggregating them into a numeric national ranking without empirical validation.
+
+### Boundary conditions and evidence quality
+
+The JRC report is an evidence-informed practical handbook drawing on comparative mapping, desk research, stakeholder input and case studies. It does not establish experimentally validated effect sizes for institutional reforms. Do not claim that adopting any single role or foresight tool guarantees national resilience or reduces cyber losses. Its national examples illustrate viable institutional arrangements, not controlled causal comparisons.
+
+**APA reference:** Bol, E., Trainauskiene, S., Fernández, F., Bosch, F., Glenday, P., Seary, K., Rodriguez, L., & Astudillo, C. (2026). *From mindset to action: A handbook for future-oriented policymaking*. Publications Office of the European Union. https://doi.org/10.2760/9966708
+
 ## AI scenarios and capability trajectories
 
 1. Government Office for Science. (2026, June 15). *AI scenarios 2030: Helping policymakers plan for the future of AI*. [GOV.UK](https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai). Government foresight report; five scenarios across three capability trajectories, with security, geopolitical, economic and social implications.
@@ -68,6 +122,8 @@ OECD. (2026). *Strategic foresight for future-fit education policy: Internationa
 3. International AI Safety Report. (2026, February 3). *International AI Safety Report 2026*. [Official report](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026). Scientific evidence review of general-purpose AI capabilities and risks; distinct from scenario exercises.
 
 ## Foresight methods and practical exercises
+
+**Institutionalisation companion:** The 2026 JRC handbook is discussed in [Institutionalising Strategic Foresight for National Resilience](#institutionalising-strategic-foresight-for-national-resilience). It complements rather than replaces the tools below.
 
 4. Government Office for Science. (2024). *Futures toolkit for policymakers and analysts*. [GOV.UK](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts). Twelve futures tools, implementation guidance and pathways for policy development.
 5. Government Office for Science. (2026, September 22). *Futures Toolkit: Resources for government officials* [Updated collection]. [GOV.UK](https://www.gov.uk/government/collections/futures-toolkit-resources-for-government-officials). Facilitator guides and worksheets for horizon scanning, driver mapping, scenarios, windtunnelling, backcasting and roadmapping.
