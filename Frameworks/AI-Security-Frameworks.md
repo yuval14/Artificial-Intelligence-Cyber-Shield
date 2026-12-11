@@ -77,7 +77,8 @@ See [AI Agent Security](AI-Agent-Security.md) for identity controls and [AI Inci
 | --- | --- | --- |
 | [NIST IR 8596 - Cyber AI Profile](https://csrc.nist.gov/pubs/ir/8596/iprd) | Initial preliminary draft, December 2025 | Apply the NIST Cybersecurity Framework to securing AI systems, using AI for cyber defense, and countering AI-enabled attacks. |
 | [NIST IR 8607 - Cyber AI Profile Workshop #2](https://csrc.nist.gov/pubs/ir/8607/final) | Final workshop report, August 2026 | Review stakeholder feedback on the draft profile and its implementation. |
-| [NIST SP 800-53 Control Overlays for Super Intelligence Systems (COSIS)](https://csrc.nist.gov/Projects/cosis) | Project in development, formerly COSAiS. A concept paper and discussion outline are available. | Track how SP 800-53 controls are tailored to AI use cases and assets such as training data, model weights, and configuration. |
+| [NIST IR 8605 - COSIS overview and methodology](NIST-IR-8605-COSIS-Control-Overlays.md) | Initial Public Draft, December 11, 2026; comments through February 12, 2027 | Five-stage process for risk-based tailoring of SP 800-53 controls to predictive, generative, development and agentic AI systems; includes risk-to-control traceability and SC-32 example. |
+| [NIST COSIS project](https://csrc.nist.gov/Projects/cosis) | Series in development; formerly COSAiS | Follow companion overlay publications IR 8605A-D and subsequent revisions. |
 
 ## CERT-In AI security auditing guidelines
 
