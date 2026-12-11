@@ -1,5 +1,9 @@
 # AI Agent Security
 
+## Oversight for autonomous AI R&D and recursive self-improvement
+
+The [SaferAI *When AI Checks AI* research proposal (December 2026)](SaferAI-When-AI-Checks-AI-RSI-Governance.md) examines governance of AI research agents that improve their own or successor models. Its proposed sandboxed Action Gateway enforces risk-tiered permissions and independent inline monitoring, retaining human approval for successor-model creation and promotion. The architecture remains unimplemented and its five incident walkthroughs are theoretical.
+
 This page lists frameworks, control patterns, and security principles for AI agents. The focus is on systems that can reason across steps, use tools, call APIs, retrieve data, maintain memory, delegate tasks, or perform actions in digital or physical environments.
 
 ## Framework comparison
