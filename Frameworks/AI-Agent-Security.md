@@ -1,5 +1,7 @@
 # AI Agent Security
 
+[AI Control, Containment and Recursive Self-Improvement: multilingual literature](../AI-Control-Containment/README.md) - CAISI agent-containment guidance, KISA agentic Zero Trust, AISI monitorability research, METR control assessment and related sources.
+
 ## Oversight for autonomous AI R&D and recursive self-improvement
 
 The [SaferAI *When AI Checks AI* research proposal (December 2026)](SaferAI-When-AI-Checks-AI-RSI-Governance.md) examines governance of AI research agents that improve their own or successor models. Its proposed sandboxed Action Gateway enforces risk-tiered permissions and independent inline monitoring, retaining human approval for successor-model creation and promotion. The architecture remains unimplemented and its five incident walkthroughs are theoretical.
