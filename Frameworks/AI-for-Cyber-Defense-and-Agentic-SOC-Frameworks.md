@@ -39,6 +39,12 @@ IAPS argues that offensive cyber agents may create a detection gap because they 
 
 For the operational mechanisms, telemetry and assessment workflow, see [Offensive Cyber Agent Detection-in-Depth](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/Offensive-Cyber-Agent-Detection-in-Depth.md). For SOC-specific monitoring and protocol detection, use [Agentic SOC Detection](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Agentic-SOC-Detection/README.md).
 
+### Interpreting evidence of agent activity
+
+ThreatDefence's [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) (MIT license) groups detection rules into three categories: framework-specific signals, behaviors associated with AI agents, and intrusion activity common to human and automated operators. The repository also includes sourced indicators, cloud decoys and synthetic test traffic.
+
+For SOC triage, distinguish evidence of tool use from evidence of autonomy. A framework signature can help identify a tool. Establishing which actions an agent selected independently requires additional evidence, such as execution records and human approval logs. Synthetic test traffic can verify a rule match but cannot establish its false-positive rate in production.
+
 ## 5. Differential Access for Cyber-Capable Models
 
 IAPS proposes **differential access** as a way to shape access to advanced cyber-capable AI so that defenders can benefit from the capability while risks from unrestricted offensive use are reduced.
@@ -164,6 +170,8 @@ Nebulock Detection Engineering and Threat Hunting Team. (2026, July 28). *Agenti
 Nebulock, Inc. (2026). *Agentic detection engineering framework* [Computer software]. GitHub. https://github.com/Nebulock-Inc/agentic-detection-engineering-framework
 
 Nebulock, Inc. (2026). *Agentic threat hunting framework* [Computer software]. GitHub. https://github.com/Nebulock-Inc/agentic-threat-hunting-framework
+
+ThreatDefence. (n.d.). *Agentic attack detections* [Computer software]. GitHub. Retrieved December 11, 2026, from https://github.com/ThreatDefence/agentic-attack-detections
 
 ## Related research reference: PAARA
 
