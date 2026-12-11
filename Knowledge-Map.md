@@ -52,6 +52,8 @@ This index reflects the research documents present at the time of creation. It e
 
 ## Frameworks
 
+- [SaferAI - When AI Checks AI: RSI Governance](Frameworks/SaferAI-When-AI-Checks-AI-RSI-Governance.md)
+
 - [AI Agent Security](Frameworks/AI-Agent-Security.md)
 - [AI Governance Risk and Assurance Frameworks](Frameworks/AI-Governance-Risk-and-Assurance-Frameworks.md)
 - [AI Governance and Assurance](Frameworks/AI-Governance-and-Assurance.md)
