@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-11",
   "resources": [
     {
       "id": "R1",
@@ -691,6 +691,21 @@
       "type": "Institutional methods",
       "status": "Candidate - metadata and link pending independent verification",
       "citation": "European Commission. (n.d.). Strategic Foresight. https://commission.europa.eu/strategy-and-policy/strategic-foresight_en [Provisional bibliographic record; verify author, title and date before citation.]"
+    },
+    {
+      "id": "R13",
+      "title": "From mindset to action: A handbook for future-oriented policymaking",
+      "year": 2026,
+      "org": "European Commission Joint Research Centre",
+      "category": "Methods",
+      "url": "https://doi.org/10.2760/9966708",
+      "citation": "Bol, E., Trainauskiene, S., Fernández, F., Bosch, F., Glenday, P., Seary, K., Rodriguez, L., & Astudillo, C. (2026). From mindset to action: A handbook for future-oriented policymaking. Publications Office of the European Union. https://doi.org/10.2760/9966708",
+      "annotation": "Evidence-informed JRC handbook on future-oriented policymaking, institutionalisation, five complementary roles, seven policy actions, 15 foresight tools and three mapping exercises. Applicability to national AI/cyber resilience is an editorial adaptation, not a source claim.",
+      "region": "European Union",
+      "language": "English",
+      "horizon": "Long-term, context-dependent",
+      "type": "Official practical handbook",
+      "status": "Primary source reviewed (full PDF)"
     }
   ],
   "terms": [
