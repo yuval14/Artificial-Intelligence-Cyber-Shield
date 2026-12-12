@@ -6,6 +6,10 @@
 
 ## Overview
 
+This page is a practical guide to structuring prompts and writing clear requirements for cybersecurity and AI-security work. It introduces **CO-STAR, RISEN, RACE, and CRISPE** as alternative ways to organize instructions to an AI model, then explains **EARS** as a complementary syntax for expressing system requirements and acceptance criteria. EARS is not itself a prompt framework.
+
+The page compares the frameworks, describes the CO-STAR components in detail, and provides cybersecurity examples for SOC investigation, vulnerability assessment, and secure agentic AI. It also covers prompt-security limits and explains why prompt wording must be supported by technical authorization, validation, monitoring, and human-approval controls.
+
 CO-STAR is a structured prompt-engineering framework commonly associated with Sheila Teo and GovTech Singapore. It organizes prompts into six elements: **Context, Objective, Style, Tone, Audience, and Response**.
 
 The framework was designed to improve the clarity and consistency of interactions with large language models. In cybersecurity and security-sensitive AI use, CO-STAR can also help reduce ambiguity, make task boundaries more explicit, improve analyst-to-model communication, and support more repeatable security workflows.
