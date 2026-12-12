@@ -70,7 +70,7 @@ This index reflects the research documents present at the time of creation. It e
 - [AI for Cyber Defense and Agentic SOC Frameworks](Frameworks/AI-for-Cyber-Defense-and-Agentic-SOC-Frameworks.md)
 - [Australia Voluntary AI Safety Standard](Frameworks/Australia-Voluntary-AI-Safety-Standard.md)
 - [CETaS Behavioural Assurance of Agentic AI](Frameworks/CETaS-Behavioural-Assurance-of-Agentic-AI.md)
-- [Prompt Structuring and Requirements Syntax for Cybersecurity](Frameworks/CO-STAR-Prompt-Engineering-for-Cybersecurity.md)
+- [Prompt Structuring and Requirements Syntax for Cybersecurity](Frameworks/Prompt-Structuring-and-Requirements-Syntax-for-Cybersecurity.md)
 - [CUSTODY Autonomous Agent Containment Framework](Frameworks/CUSTODY-Autonomous-Agent-Containment-Framework.md)
 - [CyberAI Field Guide](Frameworks/CyberAI-Field-Guide.md)
 - [FAIR AIR Approach](Frameworks/FAIR-AIR-Approach.md)
