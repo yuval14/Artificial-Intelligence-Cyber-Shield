@@ -277,6 +277,35 @@ A security-enhanced structure could therefore be represented as:
 
 This extension preserves the simplicity of CO-STAR while making security assumptions and validation requirements more explicit.
 
+## EARS as a Complementary Requirements Syntax
+
+The **Easy Approach to Requirements Syntax (EARS)** is a lightweight way to structure natural-language system requirements. It uses a small set of recognizable patterns to make the trigger or condition and the required system response clearer.
+
+EARS complements CO-STAR, but it serves a different purpose. CO-STAR structures an instruction to an AI model; EARS structures a requirement for a system or component. EARS requirements can be included in a CO-STAR prompt as explicit constraints or acceptance criteria, while the application must still enforce security-critical requirements through technical controls.
+
+EARS was developed at Rolls-Royce by **Alistair Mavin and colleagues**. Mavin is the lead author of the original 2009 paper, co-authored with Philip Wilkinson, Adrian Harwood, and Mark Novak.
+
+Common EARS patterns include:
+
+- **Ubiquitous:** `The <system> shall <response>.`
+- **Event-driven:** `When <trigger>, the <system> shall <response>.`
+- **State-driven:** `While <condition>, the <system> shall <response>.`
+- **Unwanted behavior:** `If <undesired condition>, then the <system> shall <response>.`
+- **Optional feature:** `Where <feature is enabled>, the <system> shall <response>.`
+
+For example, a security requirement can be written as:
+
+> If a requested agent action is outside its authorized scope, then the agent workflow shall block the action and request human approval.
+
+This requirement can inform the **Objective**, **Constraints**, and **Response** parts of a CO-STAR prompt. The approval gate itself must be enforced by the agent orchestration or policy layer; a prompt alone cannot guarantee enforcement.
+
+**Attribution:** EARS was introduced by Alistair Mavin, Philip Wilkinson, Adrian Harwood, and Mark Novak. Credit Alistair Mavin as its lead author and the co-authors when describing the original method.
+
+**References**
+
+- Mavin, A., Wilkinson, P., Harwood, A., & Novak, M. (2009). *Easy Approach to Requirements Syntax (EARS).* In *Proceedings of the 17th IEEE International Requirements Engineering Conference* (pp. 317-322). IEEE. https://doi.org/10.1109/RE.2009.9
+- Mavin, A. (n.d.). *EARS: Easy Approach to Requirements Syntax.* https://alistairmavin.com/ears/
+
 ## Security Design Principles
 
 When using CO-STAR for cybersecurity or AI-security operations:
