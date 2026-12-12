@@ -1,4 +1,4 @@
-# CO-STAR Prompt Engineering for Cybersecurity
+# Prompt Structuring and Requirements Syntax for Cybersecurity
 
 **Author:** Yuval Sinay  
 **Date:** August 25, 2026  
@@ -11,6 +11,20 @@ CO-STAR is a structured prompt-engineering framework commonly associated with Sh
 The framework was designed to improve the clarity and consistency of interactions with large language models. In cybersecurity and security-sensitive AI use, CO-STAR can also help reduce ambiguity, make task boundaries more explicit, improve analyst-to-model communication, and support more repeatable security workflows.
 
 CO-STAR is **not a security control by itself**. It should be treated as a prompt-design and operational-discipline technique that complements technical controls such as identity and access management, least privilege, tool authorization, sandboxing, policy enforcement, data-loss prevention, monitoring, human approval, output validation, and secure system design.
+
+## Related Prompt-Structuring Frameworks
+
+The frameworks below provide alternative ways to organize instructions. Their acronyms are practitioner conventions, not interchangeable formal standards, and expansions may vary by source. **EARS is included as a complementary requirements syntax, not as a prompt-engineering framework.**
+
+| Framework | Common expansion or purpose | Cybersecurity use |
+|---|---|---|
+| **CO-STAR** | Context, Objective, Style, Tone, Audience, Response | Full prompt structure for scoped, audience-aware and consistently formatted security analysis. |
+| **RISEN** | Role, Instructions, Steps, End goal, Narrowing | Breaks a task into steps and makes the desired result and constraints explicit. [Example guide](https://libguides.humber.ca/GenAI/prompt-engineering) |
+| **RACE** | Role, Action, Context, Expectation; some guides use **Execute** for E | A compact way to specify who the model is, what it should do, the context, and the expected result. [Example guide](https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/2025%20Mini-PD%20Institute%20%284%29%20Leveraging%20AI%20to%20Revolutionize%20Assessment%20%28Slides%29.pdf) |
+| **CRISPE** | Capacity and Role, Insight, Statement, Personality, Experiment | Adds role and background information, task, response style, and requests for alternative outputs. [Example research use](https://pmc.ncbi.nlm.nih.gov/articles/PMC11717291/) |
+| **EARS** | Easy Approach to Requirements Syntax; structures system requirements using condition, trigger, and response patterns | Expresses testable system behavior or acceptance criteria that can accompany a prompt. It does not itself structure a prompt. [Official EARS guide](https://alistairmavin.com/ears/) |
+
+For security-sensitive workflows, select a prompt structure that makes the task, evidence boundaries, prohibited actions, output format, and human-approval conditions clear. Treat security-critical conditions as system requirements and enforce them through the application or policy layer, not through prompt wording alone.
 
 ## CO-STAR Components
 
