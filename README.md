@@ -2,7 +2,7 @@
 
 ![AI Cyber Shield research portal](Images/ai-cyber-shield-portal.svg)
 
-[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/)
+[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/) · [Research blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
@@ -301,12 +301,7 @@ Including:
 
 ### Independent AI Security Researchers & Practitioner Blogs
 
-- [AI Governance and Risk Management](https://hernanhuwyler.wordpress.com/) by Hernan Huwyler covers AI risk, audit and governance. His Microsoft 365 Copilot guidance illustrates how to review agent identities, connector permissions, approval gates and audit evidence. Verify implementation details against current vendor documentation.
-- [Embrace The Red](https://embracethered.com/blog/) by Johann Rehberger documents security incidents and vulnerabilities in AI assistants and agents, with lessons for permissions and data protection.
-- [Simon Willison’s Weblog](https://simonwillison.net/tags/prompt-injection/) tracks prompt injection and ways to limit the impact of untrusted content in applications that use language models.
-- [Schneier on Security](https://www.schneier.com/tag/ai/) by Bruce Schneier examines AI policy, systemic risk and the security implications of delegating decisions to AI systems.
-
-Distinguish firsthand experiments from commentary. Follow links to original studies or advisories and check their review status before citing findings.
+[Browse the directory](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md) for AI governance, agent security, prompt injection and policy analysis by Hernan Huwyler, Johann Rehberger, Simon Willison and Bruce Schneier.
 
 ## Repository roadmap
 
