@@ -2,7 +2,7 @@
 
 ![Knowledge area distribution](Images/knowledge-map.svg)
 
-[Interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) · [JSON index](knowledge-index.json)
+[Interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) · [JSON index](knowledge-index.json) · [Independent AI Security Researchers & Practitioner Blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
 
 This index reflects the research documents present at the time of creation. It excludes repository governance files and is not a count of individual external references.
 
