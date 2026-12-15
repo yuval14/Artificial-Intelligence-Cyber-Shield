@@ -299,9 +299,14 @@ Including:
 5. OWASP Agentic AI Security Incidents & Exploits.
 6. IAPS analysis of the July 2026 OpenAI/Hugging Face autonomous-agent incident.
 
-### Practitioner blogs on AI governance and security
+### Independent AI Security Researchers & Practitioner Blogs
 
 - [AI Governance and Risk Management](https://hernanhuwyler.wordpress.com/) by Hernan Huwyler covers AI risk, audit and governance. His Microsoft 365 Copilot guidance illustrates how to review agent identities, connector permissions, approval gates and audit evidence. Verify implementation details against current vendor documentation.
+- [Embrace The Red](https://embracethered.com/blog/) by Johann Rehberger documents security incidents and vulnerabilities in AI assistants and agents, with lessons for permissions and data protection.
+- [Simon Willison’s Weblog](https://simonwillison.net/tags/prompt-injection/) tracks prompt injection and ways to limit the impact of untrusted content in applications that use language models.
+- [Schneier on Security](https://www.schneier.com/tag/ai/) by Bruce Schneier examines AI policy, systemic risk and the security implications of delegating decisions to AI systems.
+
+Distinguish firsthand experiments from commentary. Follow links to original studies or advisories and check their review status before citing findings.
 
 ## Repository roadmap
 
