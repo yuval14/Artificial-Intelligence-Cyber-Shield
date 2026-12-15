@@ -299,6 +299,10 @@ Including:
 5. OWASP Agentic AI Security Incidents & Exploits.
 6. IAPS analysis of the July 2026 OpenAI/Hugging Face autonomous-agent incident.
 
+### Practitioner blogs on AI governance and security
+
+- [AI Governance and Risk Management](https://hernanhuwyler.wordpress.com/) by Hernan Huwyler covers AI risk, audit and governance. His Microsoft 365 Copilot guidance illustrates how to review agent identities, connector permissions, approval gates and audit evidence. Verify implementation details against current vendor documentation.
+
 ## Repository roadmap
 
 1. Expand AI security and governance frameworks.
