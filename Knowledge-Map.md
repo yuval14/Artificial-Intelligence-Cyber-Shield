@@ -56,6 +56,8 @@ This index reflects the research documents present at the time of creation. It e
 
 ## Frameworks
 
+- [OWASP AI Security](OWASP-AI-Security.md)
+
 - [SaferAI - When AI Checks AI: RSI Governance](Frameworks/SaferAI-When-AI-Checks-AI-RSI-Governance.md)
 
 - [AI Agent Security](Frameworks/AI-Agent-Security.md)
