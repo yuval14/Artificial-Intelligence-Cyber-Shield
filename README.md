@@ -2,11 +2,11 @@
 
 ![AI Cyber Shield research portal](Images/ai-cyber-shield-portal.svg)
 
-[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [OWASP AI Security](OWASP-AI-Security.md) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/) · [Research blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
+[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [OWASP AI Security](OWASP-AI-Security.md) · [UK AISI](UK-AISI.md) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/) · [Research blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
-| 58 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| 59 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
 
 Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
 
@@ -47,6 +47,8 @@ The main goal is to connect AI governance, AI safety, AI threat modeling, red te
 | Organizational certifications and assurance | ISO/IEC 42001, CSA STAR for AI, accreditation, registry assurance, and supporting organizational certifications |
 
 ## AI control, containment and recursive self-improvement
+
+Browse the [UK AI Security Institute (AISI)](UK-AISI.md) directory for research on agent monitoring, cyber evaluations, incident investigations and safety cases.
 
 [Multilingual research hub (13 reviewed sources, December 2026)](AI-Control-Containment/README.md) - national guidance, technical agent containment, monitoring efficacy, meaningful human oversight, multi-agent governance and recursive self-improvement. Source types and research limitations are recorded explicitly.
 
