@@ -2,11 +2,11 @@
 
 ![AI Cyber Shield research portal](Images/ai-cyber-shield-portal.svg)
 
-[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/) · [Research blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
+[Explore the knowledge map](Knowledge-Map.md) · [Agent security](AI-Agent-Security/) · [Frameworks](Frameworks/) · [OWASP AI Security](OWASP-AI-Security.md) · [Threat landscape](Threat-Landscape/) · [Incident response](AI-Incident-Response/) · [System hardening](System-Hardening/) · [Courses](AI-Free-Courses/) · [Research blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
 
 | Research documents | Knowledge areas | Interactive portal |
 | ---: | ---: | --- |
-| 57 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| 58 | 13 | [Explore (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
 
 Related research: [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution).
 
@@ -83,6 +83,8 @@ Related research: [PAARA - bibliographic reference](AI-Agent-Security/PAARA-Perm
 | [Organizational AI Certifications and Assurance Programs](Organizational-Certifications/AI-Organizational-Certifications.md) | ISO/IEC 42001 certification, CSA STAR for AI levels, AICM, AI-CAIQ, accreditation, and assurance verification |
 
 ### Recent OWASP guidance
+
+Browse the [OWASP AI Security](OWASP-AI-Security.md) directory for standards, risk lists, agent security guidance, assessment manuals, incident response and the four-part data security series.
 
 - [Securing Agentic Applications V2](Frameworks/AI-Agent-Security.md#owasp-securing-agentic-applications-v2) - agent authorization, tool integrity, runtime enforcement, and assurance.
 - [GenAI data security and AI infrastructure guidance](Frameworks/AI-Security-Frameworks.md#owasp-data-and-infrastructure-security) - AI data security posture management and neocloud risk assessment.
