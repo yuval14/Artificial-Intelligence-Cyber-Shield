@@ -90,6 +90,11 @@
     "group": "AI Workforce"
   },
   {
+    "title": "OWASP AI Security",
+    "path": "OWASP-AI-Security.md",
+    "group": "Frameworks"
+  },
+  {
     "title": "AI Agent Security",
     "path": "Frameworks/AI-Agent-Security.md",
     "group": "Frameworks"
