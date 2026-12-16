@@ -95,6 +95,11 @@
     "group": "Frameworks"
   },
   {
+    "title": "UK AI Security Institute (AISI)",
+    "path": "UK-AISI.md",
+    "group": "Frameworks"
+  },
+  {
     "title": "AI Agent Security",
     "path": "Frameworks/AI-Agent-Security.md",
     "group": "Frameworks"
