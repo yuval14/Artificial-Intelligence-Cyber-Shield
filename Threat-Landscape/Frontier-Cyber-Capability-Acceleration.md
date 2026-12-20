@@ -8,6 +8,14 @@ The durable security lesson is that **defender timelines are compressing**. Orga
 
 This page focuses on the security-engineering implications rather than treating benchmark or vendor-reported capability claims as guaranteed real-world performance.
 
+## December 2026 case study: runtime adaptation
+
+[OpenAI's Dynamic Weird Machine Programming report](https://openai.com/index/dynamic-weird-machine-programming/), published December 15, 2026, describes a model adapting an exploitation attempt to a live NGINX target. OpenAI reports that GPT-6 Cyber reached code execution in every observed trial under a tested configuration where its hard-coded comparison failed.
+
+This is a vendor-reported case study involving one vulnerability, not a general success-rate estimate. The article does not disclose a trial count, and independent replication and peer review were not established. Its narrower defensive implication is that previously assessed exploitation difficulty can change when capable models assist an attacker.
+
+For vulnerability management, reassess exposed, high-consequence systems using current threat intelligence and authorized evidence. Record environment, affected versions, trial counts where available, human assistance, time and resource budgets, failures, and remediation outcomes. Revisit exploitability assumptions or severity scoring only when the evidence supports the change. Prioritize patching, exposure reduction and compensating controls; retain the distinction between a laboratory result and confirmed exploitation in the wild.
+
 ## Defensive shift
 
 ```text
@@ -133,6 +141,8 @@ Recommended metrics include:
 - [AI for Cyber Defense and Agentic SOC Frameworks](../Frameworks/AI-for-Cyber-Defense-and-Agentic-SOC-Frameworks.md)
 - [System Hardening Against AI and Agentic AI Threats](../System-Hardening/System-Hardening-Against-AI-Threats.md)
 
-## APA 7 Reference
+## References
 
 Covino, C. (2026, April 16). *Mythos and the evolving cyber landscape: Implications and policy priorities*. Institute for AI Policy and Strategy. https://www.iaps.ai/research/mythos-and-the-evolving-cyber-landscape-implications-and-policy-priorities-Bu4xs
+
+Aitel, D. (2026, December 15). *Dynamic weird machine programming*. OpenAI. https://openai.com/index/dynamic-weird-machine-programming/
