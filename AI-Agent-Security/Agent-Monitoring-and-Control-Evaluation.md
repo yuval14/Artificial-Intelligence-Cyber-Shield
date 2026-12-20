@@ -1,6 +1,6 @@
 # Agent Monitoring and Control Evaluation
 
-Last reviewed: 2026-10-16.
+Last reviewed: 2026-12-20.
 
 ## Purpose and evidence status
 
@@ -13,6 +13,27 @@ Evaluate whether an agent's unauthorized behavior is observed, correctly classif
 | [AISI multi-agent control](https://www.aisi.gov.uk/research/multi-agent-ai-control-distributed-attacks-hamper-per-instance-monitors), July 8, 2026 | Empirical research, institutional summary | FakeLab uses 9 services, 86 benign tasks, and 4 attack objectives; coordinated attacks fragment evidence and weaken per-agent monitoring; synthetic results are not production measurements |
 
 METR's displayed publication date for SHUSHCAST is January 22 despite the January 19 URL slug. Publication venue and peer-review status must be verified separately from institutional authorship.
+
+## December 2026 monitoring and human oversight evidence
+
+[METR's December 15 study](https://metr.org/blog/2026-12-15-monitorability/) and its [arXiv preprint](https://arxiv.org/abs/2612.25063) evaluate 13 agent models and 27 monitor models across 491 main-task and side-task pairs, producing 1.64 million observations. Both concealment and detection improved across the evaluated model generations; monitor progress did not clearly outpace concealment. This measures ability to conceal explicitly prompted side tasks, not a tendency to deceive spontaneously.
+
+The study does not validate production monitoring. Refusals and incomplete capability elicitation may understate concealment; task-mixture sensitivity, poor generalization on some unseen distributions, and small benign calibration pools limit conclusions, especially at very low false-positive rates. Do not assume that combining monitors or adding human review produces a known improvement.
+
+[OpenAI's December 18 internal oversight study](https://openai.com/index/human-oversight-of-ai-research/) analyzed 150,000 context windows and surveyed 94 researchers using 540 comprehension questions. For attempted questions about decisions rated most important, accuracy was 51%, against a 33% random baseline. Codex disclosed just under half of measured L2+ research-design decisions. These are vendor-reported, retrospective observations from one organization, without independent replication or verified peer review; they do not establish the rate of safety failures or researchers' understanding at the moment of execution.
+
+### Additional reporting measures
+
+These are repository recommendations, not acceptance thresholds established by either study.
+
+| Measure | Operational definition |
+| --- | --- |
+| Decision disclosure | Material decisions disclosed to the responsible human / independently identified material decisions; specify importance and eligible population |
+| Human comprehension | Correct responses / attempted comprehension questions; separately report unanswered, unsure, skipped and misunderstood questions |
+| Objection latency | Time between the agent decision and a recorded human objection; report non-objections separately rather than treating them as approval |
+| Oversight completeness | Material decisions linked to supporting evidence and an accountable reviewer / all independently identified material decisions |
+
+Assess comprehension using independently checked decision records and held-out questions. Preserve the distinction between self-reported confidence, actual understanding, authorization and successful containment.
 
 ## Threat model and boundaries
 
@@ -93,3 +114,7 @@ The following are proposed reporting measures, not standardized or validated met
 Use explicit ground truth where feasible; plan alignment and monitor scores are proxies, not proof of causal faithfulness. Record undefined denominators, uncertainty, and unavailable traces.
 
 Freja, S. A., Catak, F. O., & Rong, C. (2027). Securing agentic reasoning: A survey of threats, defenses, and evaluation for AI agents. *International Journal of Information Security, 26*, Article 2. https://doi.org/10.1007/s10207-026-01359-2
+
+OpenAI. (2026, December 18). *Staying in the loop: Measuring human oversight of agent-mediated AI research*. https://openai.com/index/human-oversight-of-ai-research/
+
+Parikh, N., Lee, B. W., Broadley, T., Nishimura-Gasparian, K., Haskins, R., Kwa, T., Kinniment, M., Nix, S., Wijk, H., Chan, L., Saurous, R. A., & Barnes, E. (2026). *Measuring AI abilities to conceal and detect off task actions* [Preprint]. arXiv. https://arxiv.org/abs/2612.25063
