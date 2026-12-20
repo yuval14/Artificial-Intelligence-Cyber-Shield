@@ -17,6 +17,20 @@ Use this directory to select OWASP guidance for an AI security review. Each entr
 | [GenAI Security Industry Framework Crosswalk](https://genai.owasp.org/resource/genai-security-industry-framework-crosswalk/) | Compare coverage across frameworks before reusing audit evidence. |
 | [AIUC-1 Crosswalk for the OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/aiuc-1-crosswalks-owasp-top-10-for-agentic-applications/) | Trace agent risks to AIUC-1 requirements and identify risks that need additional evidence. |
 
+## Version and revision review - December 20, 2026
+
+The [official AISVS repository](https://github.com/OWASP/AISVS) identifies [1.01](https://github.com/OWASP/AISVS/tree/main/1.01/en) as the stable release and [1.02-dev](https://github.com/OWASP/AISVS/tree/main/1.02-dev/en) as the active development draft. The project landing page may lag the repository. Do not describe draft requirements as a published stable standard; include the version and, for development material, the exact commit used in an assessment.
+
+| Resource and status | Substantive change reviewed | Assessment implication |
+| --- | --- | --- |
+| AISVS 1.02-dev, December 17-19; development draft | Chat-template integrity and rendering; reviewed model-repository code execution; shared-destination response authorization; output checks before streamed chunks are delivered; explicit verification that manual shutdown halts inference and outputs | Review the draft delta separately from stable 1.01 compliance; test enforcement rather than documenting a policy alone |
+| AI Agent Security Cheat Sheet, December 18; living guidance | Authorization for every agent-memory read and write, scoped to the authenticated principal, user and session | Test cross-user and cross-session denial for both read and write paths |
+| MCP Security Cheat Sheet, December 18; living guidance | SSRF destination checks include redirects and resolved IP addresses | Validate each redirected destination and resolved address before connecting; do not rely on the original hostname alone |
+
+Revision evidence: [AISVS chat templates](https://github.com/OWASP/AISVS/commit/1242750f64c550b36ff3c7f642a786c92a1881d0), [model-repository execution](https://github.com/OWASP/AISVS/commit/be7386909161034a6d7a1eae818a5a5431c180cf), [shutdown verification](https://github.com/OWASP/AISVS/commit/ab92ceb494edf9ac16fa7a78d7c16fdf255697bc), [streamed output](https://github.com/OWASP/AISVS/commit/d121f6c05ea507a5fb633d6f4810ac5bab72b05d), [memory authorization](https://github.com/OWASP/CheatSheetSeries/commit/8d7da8286b98b3f3b4a7fa4f83ec1e00196463ae), and [MCP SSRF validation](https://github.com/OWASP/CheatSheetSeries/commit/46540f9d38947b84fa60be04375cbc4b8313719f).
+
+These are community standards-development and implementation-guidance updates, not peer-reviewed empirical evidence that a deployment is secure.
+
 ## Risk lists
 
 Choose the list that matches the component under review. An agent using an LLM and an MCP server can span three lists. Track coverage for each component separately.
@@ -122,3 +136,11 @@ Use these editions to interpret older assessments. The current references appear
 ## Official collections
 
 [GenAI Security Project](https://genai.owasp.org/) · [Resources Library](https://genai.owasp.org/resources/) · [AI Exchange](https://owaspai.org/) · [Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
+
+## References for revision review
+
+OWASP Foundation. (2026). *Artificial Intelligence Security Verification Standard* (Version 1.02 development draft). Retrieved December 20, 2026, from https://github.com/OWASP/AISVS/tree/main/1.02-dev/en
+
+OWASP Foundation. (n.d.). *AI agent security cheat sheet*. Retrieved December 20, 2026, from https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html
+
+OWASP Foundation. (n.d.). *MCP security cheat sheet*. Retrieved December 20, 2026, from https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html
