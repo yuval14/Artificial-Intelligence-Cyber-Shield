@@ -2,6 +2,8 @@
 
 Curated primary-source catalog for strategic foresight, anticipatory governance, AI capability trajectories, emerging critical risks and national resilience. Entries are bibliographic annotations, not new frameworks, predictions, standards or endorsements. Links point to the publishers; no third-party full texts are reproduced.
 
+[Explore 14 foresight methods through a hospital cybersecurity case](#cyber-foresight-methods)
+
 ## Interactive knowledge hub
 
 [Open the interactive Strategic Foresight portal](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/AI-Strategic-Foresight/) (GitHub Pages, when enabled) | [Structured catalog](data/catalog.json)
@@ -60,6 +62,168 @@ OECD. (n.d.). *Strategic foresight*. Retrieved December 3, 2026, from https://ww
 OECD. (2025). *Strategic foresight toolkit for resilient public policy: A comprehensive foresight methodology to support sustainable and future-ready public policy*. https://doi.org/10.1787/bcdd9304-en
 
 OECD. (2026). *Strategic foresight for future-fit education policy: International experiences and lessons learned* (Annex B, Glossary of strategic foresight terms). https://www.oecd.org/en/publications/strategic-foresight-for-future-fit-education-policy_9b622903-en/full-report/glossary-of-strategic-foresight-terms_823a8a0c.html
+
+## Cyber foresight methods
+
+**Decision for 2035.** Should a hospital network invest in a shared backup identity service, independent local access or both? The examples below use one fictional case. The deadlines and service targets illustrate decisions a team could test. They carry no clinical or regulatory authority. The references support the methods. The cyber applications are editorial examples.
+
+| Question | Methods to consider |
+| --- | --- |
+| What is changing and whose perspective is missing? | Horizon scanning, STEEPV, Delphi |
+| Which uncertainties could change our decision? | Driver mapping, Wilson Matrix |
+| Which dependencies might amplify disruption? | Cross-impact analysis, Vester influence matrix, MICMAC |
+| Which futures and indirect effects should we explore? | 2x2 scenario matrix, morphological analysis, futures wheel |
+| What should we fund now and how could we test it? | Three Horizons, policy stress testing, backcasting |
+
+### Detect and prioritise change
+
+#### Horizon scanning
+
+Collect dated observations from diverse sources. Group related signals, check for a common origin and record what would strengthen or weaken each interpretation. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** Three hospital tenders require offline access. Check whether they copied one template before treating them as independent evidence of a change in demand.
+
+**Output.** Signal register.
+
+#### STEEPV
+
+Sort drivers into societal, technological, economic, environmental, political and values categories. Use empty categories to identify missing perspectives. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** For emergency access, examine staff turnover, offline credentials, licensing costs, power disruption, sovereignty rules and patient privacy, respectively.
+
+**Output.** Driver inventory.
+
+#### Delphi method
+
+Collect independent judgments in successive rounds. Share anonymised summaries and reasons, invite revisions and preserve persistent disagreement. [Dalkey & Helmer (1963)](https://doi.org/10.1287/mnsc.9.3.458)
+
+**Cyber example.** Ask hospital operators how long they could sustain offline access. Separate estimates for staffed and unstaffed shifts if the panel identifies staffing as the reason for disagreement.
+
+**Output.** Expert estimates and dissent.
+
+#### Driver mapping
+
+Cluster observations into forces that could change a decision. Specify the direction, time horizon and evidence for each force before comparing importance and uncertainty. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** Group shared login contracts and supplier consolidation under identity provider concentration. Keep local recovery capability separate because hospitals can change it independently.
+
+**Output.** Map of drivers and assumptions.
+
+#### Wilson Matrix
+
+Place each driver on two axes, its impact on the decision and uncertainty about its future course. Use high-impact, uncertain drivers to distinguish scenarios. [Amer et al. (2013)](https://doi.org/10.1016/j.futures.2012.10.003)
+
+**Cyber example.** Treat continuing demand for emergency care as a planning assumption. Explore alternative futures for provider concentration because its direction could change the value of a shared fallback.
+
+**Output.** Critical uncertainties.
+
+Driver mapping can incorporate the Wilson Matrix directly. A team that has already assessed impact and uncertainty can reuse that assessment. Uncertainty concerns how confidently we can describe a future development. A likelihood estimate concerns the chance of a specified event within a defined period.
+
+| Impact on the decision | Lower uncertainty | Higher uncertainty |
+| --- | --- | --- |
+| Higher | Include in the baseline and review assumptions | Build scenarios around alternative outcomes |
+| Lower | Revisit at the next planning cycle | Monitor for signals that could raise impact |
+
+The two axes above classify drivers. The scenario matrix below uses two selected drivers as its axes. Each cell then describes a possible operating environment.
+
+### Examine dependencies
+
+#### Cross-impact analysis
+
+For each ordered pair of events, compare the assessed likelihood of the second event with and without the first. Record the mechanism and time window. Keep qualitative judgments qualitative. [Gordon & Hayward (1968)](https://doi.org/10.1016/S0016-3287(68)80003-5)
+
+**Cyber example.** Would a regional identity outage increase the chance of help-desk overload within an hour? Compare hospitals with local sign-in against those requiring central support.
+
+**Output.** Conditional event matrix.
+
+#### Vester influence matrix
+
+Score the strength of each direct influence from row to column. Compare outgoing row totals (active sums) and incoming column totals (passive sums) to identify potential leverage points and sensitive outcomes. [Priester et al. (2014)](https://doi.org/10.1016/j.trpro.2014.11.008)
+
+**Cyber example.** Score how staffing, reset queues and access delays affect one another. A high incoming total for delays suggests tracking them as an outcome. Test staffing changes in an exercise.
+
+**Output.** Direct influence profiles.
+
+#### MICMAC
+
+Map direct influence and dependence, then use successive matrix powers to examine indirect paths. Compare rankings and test whether small changes in judgments alter the result. [Godet et al. (2009)](https://archivo.cepal.org/pdfs/GuiaProspectiva/Godet-strategic-foresight-n10-2009.pdf)
+
+**Cyber example.** Trace how contract terms affect offline testing, which affects recovery readiness. Check whether procurement becomes more influential when indirect paths count.
+
+**Output.** Direct and indirect rankings.
+
+### Develop scenarios and trace consequences
+
+#### 2x2 scenario matrix
+
+Choose two important uncertainties that can vary independently. Define plausible endpoints and describe the four combinations, checking each for internal consistency. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** Cross concentrated or distributed identity provision with strong or weak local recovery. In the concentrated but well-prepared case, test whether local access survives a common outage.
+
+**Output.** Four contrasting scenarios.
+
+| Identity provision | Strong local recovery | Weak local recovery |
+| --- | --- | --- |
+| Concentrated | Sites switch locally during a shared outage. Test how long they can operate. | Many sites lose access together. Test regional support capacity. |
+| Distributed | Sites recover separately. Test reconciliation across providers. | Disruption may remain local. Test how affected sites obtain mutual assistance. |
+
+#### Morphological analysis
+
+List possible states for several dimensions. Check pairs for incompatibility, then review whole combinations for plausibility and select distinct cases. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** Combine connectivity, credential availability and staffing. Exclude a remote-only approval process during total isolation unless an independent communication channel exists.
+
+**Output.** Consistent scenario combinations.
+
+#### Futures wheel
+
+Start with one change and branch out to immediate consequences, then effects of those consequences. Label assumptions on each branch. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** Loss of central sign-in leads to paper orders, then a reconciliation backlog, then delayed transfers. Ask clinical teams where safeguards could interrupt that sequence.
+
+**Output.** Map of cascading effects.
+
+### Test options and plan the transition
+
+#### Three Horizons
+
+Compare the dominant current pattern, emerging alternatives and transitional innovations. Examine how all three coexist and which experiments could prolong dependence on the current system. [Sharpe et al. (2016)](https://doi.org/10.5751/ES-08388-210247)
+
+**Cyber example.** Compare central login today, pilots of local access and a future with independently recoverable sites. Check whether a pilot still needs the central service to start.
+
+**Output.** Transition choices.
+
+#### Policy stress testing (Wind Tunnelling)
+
+Compare the same policy across scenarios using common criteria. Record where it fails, what adaptation would help and what signal would trigger a review. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** Test a regional backup login service in all four scenarios. If both login paths rely on one provider, require a separate recovery path before accepting the design.
+
+**Output.** Policy comparison and triggers.
+
+#### Backcasting
+
+Define a measurable future outcome. Work backwards through its prerequisites, assigning owners and evidence to the earliest decisions. [Government Office for Science (2024)](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html)
+
+**Cyber example.** For a 2035 goal of four hours of independent emergency access, require a multi-site drill by 2033, site pilots by 2030 and procurement criteria in the next contract cycle.
+
+**Output.** Dated prerequisites.
+
+### Method references
+
+Amer, M., Daim, T. U., & Jetter, A. (2013). A review of scenario planning. *Futures, 46*, 23-40. <https://doi.org/10.1016/j.futures.2012.10.003>
+
+Dalkey, N., & Helmer, O. (1963). An experimental application of the DELPHI method to the use of experts. *Management Science, 9*(3), 458-467. <https://doi.org/10.1287/mnsc.9.3.458>
+
+Godet, M., Durance, P., & Gerber, A. (2009). *Strategic foresight: La prospective. Use and misuse of scenario building* (LIPSOR Working Paper No. 10). Conservatoire national des arts et métiers. <https://archivo.cepal.org/pdfs/GuiaProspectiva/Godet-strategic-foresight-n10-2009.pdf>
+
+Gordon, T. J., & Hayward, H. (1968). Initial experiments with the cross impact matrix method of forecasting. *Futures, 1*(2), 100-116. <https://doi.org/10.1016/S0016-3287(68)80003-5>
+
+Government Office for Science. (2024). *The futures toolkit*. GOV.UK. <https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html>
+
+Priester, R., Miramontes, M., & Wulfhorst, G. (2014). A generic code of urban mobility: How can cities drive future sustainable development? *Transportation Research Procedia, 4*, 90-102. <https://doi.org/10.1016/j.trpro.2014.11.008>
+
+Sharpe, B., Hodgson, A., Leicester, G., Lyon, A., & Fazey, I. (2016). Three horizons: A pathways practice for transformation. *Ecology and Society, 21*(2), Article 47. <https://doi.org/10.5751/ES-08388-210247>
 
 ## Institutionalising Strategic Foresight for National Resilience
 
