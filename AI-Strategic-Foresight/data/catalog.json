@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "reviewed": "2026-12-11",
   "resources": [
     {
@@ -735,11 +735,11 @@
     ],
     [
       "Horizon scanning",
-      "Systematic collection of early evidence of emerging change",
+      "Collect dated observations from diverse sources. Group related signals, check for a common origin and record what would strengthen or weaken each interpretation.",
       "Government Office for Science (2024)",
-      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
       "Detection",
-      "Emerging trends and signals"
+      "Signal register. Cyber example: Three hospital tenders require offline access. Check whether they copied one template before treating them as independent evidence of a change in demand."
     ],
     [
       "Weak signals",
@@ -767,19 +767,19 @@
     ],
     [
       "Policy stress testing (windtunnelling)",
-      "Testing strategic options under contrasting external conditions",
+      "Wind tunnelling compares the same policy across scenarios using common criteria. Record where it fails, what adaptation would help and what signal would trigger a review.",
       "Government Office for Science (2024)",
-      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
       "Testing",
-      "Gaps and adaptations"
+      "Policy comparison and triggers. Cyber example: Test a regional backup login service in all four scenarios. If both login paths rely on one provider, require a separate recovery path before accepting the design."
     ],
     [
       "Backcasting",
-      "Working backward from a desired future to identify required actions",
+      "Define a measurable future outcome. Work backwards through its prerequisites, assigning owners and evidence to the earliest decisions.",
       "Government Office for Science (2024)",
-      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
       "Planning",
-      "Actions toward preferred future"
+      "Dated prerequisites. Cyber example: For a 2035 goal of four hours of independent emergency access, require a multi-site drill by 2033, site pilots by 2030 and procurement criteria in the next contract cycle."
     ],
     [
       "Roadmapping",
@@ -788,6 +788,94 @@
       "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
       "Planning",
       "Milestones and inputs"
+    ],
+    [
+      "STEEPV",
+      "Sort drivers into societal, technological, economic, environmental, political and values categories. Use empty categories to identify missing perspectives.",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "Detection",
+      "Driver inventory. Cyber example: For emergency access, examine staff turnover, offline credentials, licensing costs, power disruption, sovereignty rules and patient privacy, respectively."
+    ],
+    [
+      "Delphi method",
+      "Collect independent judgments in successive rounds. Share anonymised summaries and reasons, invite revisions and preserve persistent disagreement.",
+      "Dalkey & Helmer (1963)",
+      "https://doi.org/10.1287/mnsc.9.3.458",
+      "Assessment",
+      "Expert estimates and dissent. Cyber example: Ask hospital operators how long they could sustain offline access. Separate estimates for staffed and unstaffed shifts if the panel identifies staffing as the reason for disagreement."
+    ],
+    [
+      "Driver mapping",
+      "Cluster observations into forces that could change a decision. Specify the direction, time horizon and evidence for each force before comparing importance and uncertainty.",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "Assessment",
+      "Map of drivers and assumptions. Cyber example: Group shared login contracts and supplier consolidation under identity provider concentration. Keep local recovery capability separate because hospitals can change it independently."
+    ],
+    [
+      "Wilson Matrix",
+      "Place each driver on two axes, its impact on the decision and uncertainty about its future course. Use high-impact, uncertain drivers to distinguish scenarios.",
+      "Amer et al. (2013)",
+      "https://doi.org/10.1016/j.futures.2012.10.003",
+      "Assessment",
+      "Critical uncertainties. Cyber example: Treat continuing demand for emergency care as a planning assumption. Explore alternative futures for provider concentration because its direction could change the value of a shared fallback."
+    ],
+    [
+      "Cross-impact analysis",
+      "For each ordered pair of events, compare the assessed likelihood of the second event with and without the first. Record the mechanism and time window. Keep qualitative judgments qualitative.",
+      "Gordon & Hayward (1968)",
+      "https://doi.org/10.1016/S0016-3287(68)80003-5",
+      "Assessment",
+      "Conditional event matrix. Cyber example: Would a regional identity outage increase the chance of help-desk overload within an hour? Compare hospitals with local sign-in against those requiring central support."
+    ],
+    [
+      "Vester influence matrix",
+      "Score the strength of each direct influence from row to column. Compare outgoing row totals (active sums) and incoming column totals (passive sums) to identify potential leverage points and sensitive outcomes.",
+      "Priester et al. (2014)",
+      "https://doi.org/10.1016/j.trpro.2014.11.008",
+      "Assessment",
+      "Direct influence profiles. Cyber example: Score how staffing, reset queues and access delays affect one another. A high incoming total for delays suggests tracking them as an outcome. Test staffing changes in an exercise."
+    ],
+    [
+      "MICMAC",
+      "Map direct influence and dependence, then use successive matrix powers to examine indirect paths. Compare rankings and test whether small changes in judgments alter the result.",
+      "Godet et al. (2009)",
+      "https://archivo.cepal.org/pdfs/GuiaProspectiva/Godet-strategic-foresight-n10-2009.pdf",
+      "Assessment",
+      "Direct and indirect rankings. Cyber example: Trace how contract terms affect offline testing, which affects recovery readiness. Check whether procurement becomes more influential when indirect paths count."
+    ],
+    [
+      "2x2 scenario matrix",
+      "Choose two important uncertainties that can vary independently. Define plausible endpoints and describe the four combinations, checking each for internal consistency.",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "Assessment",
+      "Four contrasting scenarios. Cyber example: Cross concentrated or distributed identity provision with strong or weak local recovery. In the concentrated but well-prepared case, test whether local access survives a common outage."
+    ],
+    [
+      "Morphological analysis",
+      "List possible states for several dimensions. Check pairs for incompatibility, then review whole combinations for plausibility and select distinct cases.",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "Assessment",
+      "Consistent scenario combinations. Cyber example: Combine connectivity, credential availability and staffing. Exclude a remote-only approval process during total isolation unless an independent communication channel exists."
+    ],
+    [
+      "Futures wheel",
+      "Start with one change and branch out to immediate consequences, then effects of those consequences. Label assumptions on each branch.",
+      "Government Office for Science (2024)",
+      "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "Assessment",
+      "Map of cascading effects. Cyber example: Loss of central sign-in leads to paper orders, then a reconciliation backlog, then delayed transfers. Ask clinical teams where safeguards could interrupt that sequence."
+    ],
+    [
+      "Three Horizons",
+      "Compare the dominant current pattern, emerging alternatives and transitional innovations. Examine how all three coexist and which experiments could prolong dependence on the current system.",
+      "Sharpe et al. (2016)",
+      "https://doi.org/10.5751/ES-08388-210247",
+      "Planning",
+      "Transition choices. Cyber example: Compare central login today, pilots of local access and a future with independently recoverable sites. Check whether a pilot still needs the central service to start."
     ]
   ],
   "dimensions": [
