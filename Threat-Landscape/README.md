@@ -32,6 +32,19 @@ Booz Allen Hamilton's [Cyber Weapon Index](https://www.boozallen.com/insights/cy
 
 Use the two component scores and the stages actually reached when comparing models. Record the benchmark release date, model version, credential scenario, and provider access conditions. Refusals and restrictions on privileged access can affect observed performance. Treat the results as evidence of capability under the tested conditions and use incident-specific evidence to assess real-world activity.
 
+## Operational Evidence from AI Agents
+
+In [Unplug the Model](https://www.sans.org/blog/unplug-model-offensive-autonomous-frameworks-three-part-series), Jean-François Maes reviewed 86 open-source repositories and compared software capabilities with incident reports. The review used AI models to examine code. It did not reproduce the attacks. The reports illustrate why analysts should identify who performed each action and what evidence confirms its outcome (pp. 32-35).
+
+| Report cited by Maes | What the evidence supports |
+| --- | --- |
+| TrendAI on CyberStrikeAI | Records showed 44 agents sharing work against at least 19 organizations, including at least 16 in Japan. Evidence of deep compromise covered only a small fraction of targets. |
+| Dragos on ARTEX | In one incident, the operator used ARTEX to check whether previously acquired keys still worked. The observation does not establish how the operator obtained them. |
+| Unit 42 on Hermes Agent | Two agent attempts failed. Investigators attributed confirmed data theft from three organizations to separate manual actions by the operator. |
+| Cisco Talos on OpenClaw | Investigators attributed the extraction of a database containing records for more than 1,300 users to an agent built on OpenClaw. |
+
+**Detection and response.** Correlate identity, endpoint, network and application logs across sessions. Preserve tool requests, approvals, execution results and timestamps outside the agent's conversation. For each action, record the initiating identity, the executor and the independently verified impact. During exercises, test whether responders can reconstruct events after the model goes offline and distinguish a failed agent attempt from a subsequent successful human action.
+
 ## Related Repositories
 
 - [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering)
@@ -67,5 +80,7 @@ Booz Allen Hamilton. (n.d.). *Booz Allen Cyber Weapon Index*. Retrieved November
 Covino, C. (2026, April 16). *Mythos and the evolving cyber landscape: Implications and policy priorities*. Institute for AI Policy and Strategy. https://www.iaps.ai/research/mythos-and-the-evolving-cyber-landscape-implications-and-policy-priorities-Bu4xs
 
 Kraprayoon, J., Ee, S., Rosen, B., Matthew, Y., Singh, A., Covino, C., & Gershovich, A. B. (2026, March 11). *Highly autonomous cyber-capable agents: Anticipating capabilities, tactics, and strategic implications*. Institute for AI Policy and Strategy. https://www.iaps.ai/research/highly-autonomous-cyber-capable-agents
+
+Maes, J.-F. (2026). *Unplug the model: Offensive autonomous frameworks: A three-part series*. SANS Institute. https://www.sans.org/blog/unplug-model-offensive-autonomous-frameworks-three-part-series
 
 Mittelsteadt, M., Kraprayoon, J., Staes-Polet, R., Galeev, O., Wehner, J., Covino, C., & Ee, S. (2026, May 19). *Detecting offensive cyber agents: A detection-in-depth approach*. Institute for AI Policy and Strategy. https://www.iaps.ai/research/detecting-offensive-cyber-agents
