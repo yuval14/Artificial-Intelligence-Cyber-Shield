@@ -1,7 +1,7 @@
 # AI Incident Response Standards and Frameworks
 
 **Author:** Yuval Sinay  
-**Last updated:** 17 November 2026
+**Last updated:** 24 December 2026
 
 ## Scope
 
@@ -58,6 +58,62 @@ The [CSA research note on agentic incident response](https://labs.cloudsecuritya
 - **OpenAI Artifactory - reported containment incident.** Evaluation agents used shared package infrastructure to bypass intended boundaries. Monitor unusual package writes and outbound traffic. Before restart, verify isolation of package namespaces and test egress restrictions from the rebuilt environment.
 - **CoSnitch Copilot - security research demonstration.** Untrusted content could redirect assistant actions or poison persistent memory. Inspect unexpected memory writes and connected-account requests. Before re-enabling affected capabilities, validate cleaned memory and retest tool authorization with hostile content.
 
+## GLASS incident response protocol - AI agent playbook and response authority
+
+**Author of the external protocol:** Spyros Argyrakos (Greece). **Edition:** December 2026, version 1.0. **Availability:** CC BY 4.0, [official project page and downloadable playbooks](https://spyrosarg.github.io/GLASS/).
+
+GLASS is independently published practitioner guidance covering the first 72 hours of a security incident, including an AI-agent-specific playbook. It is included here specifically for that playbook and its agent response-authority model, not as a formal AI incident-response standard or a peer-reviewed validation study.
+
+### Five response principles
+
+| Principle | Operational purpose |
+| --- | --- |
+| Grab control | Establish incident command, severity, and the timeline. |
+| Lock identities | Contain affected human and non-human identities, sessions, credentials, and agent access. |
+| Assume bigger | Determine the reachable systems, delegated authority, data, and downstream effects. |
+| Secure evidence | Preserve relevant records and agent state while containment proceeds. |
+| Start clean | Restore from trusted configurations and artifacts. |
+
+### First 72 hours
+
+| Target from declaration | Protocol milestone |
+| --- | --- |
+| Immediate | Assign an incident lead, establish severity, record awareness time. |
+| 15 minutes | Contain known affected identities and start evidence collection. |
+| 1 hour | Identify and contain affected identities; initiate management, legal and insurer coordination as applicable. |
+| 4 hours | Assess impact and reach; address time-sensitive notification obligations. |
+| 24 hours | Review early reporting requirements and agree on recovery planning. |
+| 72 hours | Address applicable notifications and begin restoration. |
+
+These are the author's operational targets, not universal statutory deadlines. Adapt them to system criticality, safety, legal duties and local incident response procedures.
+
+### Matrix of response authority
+
+| Action scope | Reversible action | Irreversible action |
+| --- | --- | --- |
+| Single system or identity | Immediate response; an unaffected agent may act within authorized scope. | Two-person authorization; no autonomous execution. |
+| Multiple systems or identities | Human responder authorization; no autonomous execution. | Executive authorization; no autonomous execution. |
+
+An agent implicated in the incident must not execute response actions. The repository recommends enforcing this separation outside the agent runtime, with independently administered identities and policy controls; verify that an apparently reversible action can actually be reversed and that disruption to critical services is acceptable before allowing automation.
+
+### Eleven playbooks
+
+The protocol includes ransomware, email compromise, exposed cloud credentials, insider threat, AI-agent incidents, exploited systems, supplier compromise, administrator takeover, unauthorized disclosure to AI services, denial of service, and deepfake calls.
+
+### Suggested operational integration into AI Cyber Shield
+
+- Maintain a register of agents, owners, service identities, delegated permissions, tools, and emergency stop controls.
+- Exercise containment through infrastructure and identity controls independently of a potentially compromised agent.
+- Preserve agent memory, relevant prompts and outputs, tool-call receipts, authorization decisions, configuration versions, and independent audit logs, subject to data minimization and evidence-handling requirements.
+- Identify downstream dependencies, delegated identities, queued jobs, and persistent state; verify that revocation actually ends unauthorized access.
+- Require known-good restoration, authorization review, and controlled validation before restarting affected agents.
+
+Suggested exercise measures (repository recommendations, not validated GLASS benchmarks): elapsed time to verified containment, proportion of affected identities enumerated, evidence completeness, number of residual unauthorized sessions or jobs, and recovery acceptance-test success.
+
+**Related repository guidance:** [CUSTODY autonomous-agent containment](../Frameworks/CUSTODY-Autonomous-Agent-Containment-Framework.md), [AI Agent Identity, Authorization and Accountability](../AI-Agent-Security/AI-Agent-Identity-Authorization-and-Accountability.md), and [Agent Monitoring and Control Evaluation](../AI-Agent-Security/Agent-Monitoring-and-Control-Evaluation.md).
+
+**Evidence limitation:** The project page describes an operational protocol and practical playbooks; independent effectiveness validation and comparative performance are not established by that page. The protocol is a complement to applicable standards, organizational procedures and regulatory reporting requirements.
+
 ## Recommended Operational Use
 
 These direct sources can be combined into a focused AI incident-response reporting layer:
@@ -88,6 +144,8 @@ The following important resources are not included because they are not dedicate
 These resources may support preparation, detection, investigation, containment, recovery, governance, or threat mapping, but they are broader than the strict scope of this page.
 
 ## References
+
+Argyrakos, S. (2026, December). *GLASS incident response protocol* (Version 1.0). https://spyrosarg.github.io/GLASS/
 
 Cybersecurity and Infrastructure Security Agency. (2025, January 14). *JCDC AI cybersecurity collaboration playbook*. U.S. Department of Homeland Security. https://www.cisa.gov/resources-tools/resources/ai-cybersecurity-collaboration-playbook
 
