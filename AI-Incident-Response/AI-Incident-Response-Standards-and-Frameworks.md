@@ -114,6 +114,50 @@ Suggested exercise measures (repository recommendations, not validated GLASS ben
 
 **Evidence limitation:** The project page describes an operational protocol and practical playbooks; independent effectiveness validation and comparative performance are not established by that page. The protocol is a complement to applicable standards, organizational procedures and regulatory reporting requirements.
 
+## Comparative matrix of AI agent incident response guidance
+
+**Review date:** 24 December 2026. The selection prioritizes primary government and standards-body sources, then community frameworks and practical practitioner/vendor playbooks. It includes direct operational response guides, complementary containment/governance documents, and one severity-classification draft; these are deliberately distinguished. This is a targeted multilingual desk review (English and Chinese), not an exhaustive systematic review or empirical effectiveness ranking.
+
+| Source | Issuer / status | Scope and lifecycle | Containment and authority | Evidence and recovery | Main use / limitation |
+| --- | --- | --- | --- | --- | --- |
+| [GLASS v1.0](https://spyrosarg.github.io/GLASS/) | Independent practitioner, Dec 2026 | Full 72-hour protocol; agent case among 11 playbooks | Identity containment; response authority by scope and reversibility | Preserve agent state and evidence; rebuild from trusted baseline | Practical command and timing; not validated standard |
+| [CoSAI AI Incident Response Framework v1.0](https://github.com/cosai-oasis/ws2-defenders/blob/main/incident-response/AI-Incident-Response.md) | OASIS open project, Oct 2025 | Full AI response lifecycle; includes agent and agentic RAG architectures | RACI, provider/consumer responsibilities and playbooks | Workflow and MCP telemetry, forensics, trusted restoration/testing | Enterprise baseline; broader than autonomous agents |
+| [OWASP GenAI Incident Response Guide v1.0](https://genai.owasp.org/resource/genai-incident-response-guide-1-0/) | Community expert guide, Jul 2025 | AI incident taxonomy, severity, lifecycle, event-specific guidance | Proportional containment, identity and API restriction, roles and SLAs | SIEM/SOAR telemetry, incident analysis, eradication and recovery | Broad GenAI including supply chain and third-party providers |
+| [NIST CAISSI / NSA SISC / CISA key practices](https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation) | US joint voluntary guidance, Oct 2026 | Ten practices from preparation to reporting; SI training/evaluation | External stop mechanisms, credential revocation, persistence removal, strengthened controls before restart | Evidence collection and monitoring integrity; verified baseline; third-party/government reporting | High-capability agent control incidents; adapt to ordinary deployments |
+| [CAISI Technical Guidelines for AI Agent Containment](https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment) | Government of Canada, Nov 2026 | Cyber-capable agent testing and evaluation; section 4 operational response | Independent stop authority, whole-run and descendant-process suspension, explicit stop/resume criteria | Protected off-host records; confirmed isolation, baseline review, exercises and affected-party coordination | Technical containment and verification; not a general enterprise IR manual |
+| [NCSC Managing the Cyber Risk of Agentic AI](https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai) | UK government interim advice, Aug 2026 | Security of autonomous deployments and emergency interruption | Named owners, oversight, isolation, emergency network and inference separation | Monitor behavior and investigate; detailed evidence/recovery workflow not the focus | Practical layered controls and emergency shutdown |
+| [Careful Adoption of Agentic AI Services](https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services) | Australian ASD/ACSC and international partners, 2026 | Secure deployment and response to boundary violations | Remove access, disable agents, isolate infrastructure or pause workflows; human approval for high-impact actions | Retain agent and tool traces; remediate root cause and coordinate with affected parties | Explicit treatment of unauthorized agent activity as security incident |
+| [CSA Agentic Incident Response](https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-incident-response-practices-202610/) | Cloud Security Alliance AI Safety Initiative, Oct 2026 | Enterprise translation of frontier incident practices | Governance artifacts, control policy and risk acceptance before resumption | Preserve denied actions and traces; verified restoration, notification and exercises | Bridge between frontier labs and business use; derivative research note |
+| [Arcjet AI Agent Incident Response](https://arcjet.com/learn/ai-agent-incident-response) | Vendor practitioner guide, Sep 2026; updated Dec 2026 | Agent compromise response and explicit exit conditions | Stop runs, retries, queued work and delegated access through independent controls | Correlate tool effects, inspect persistence, repair authorization boundary | Implementation-oriented; illustrative rather than independently validated |
+| [Zenity AI Incident Response](https://zenity.io/academy/ai-incident-response) | Vendor practitioner guide, Aug 2026; updated Nov 2026 | Agent compromise playbook embedded in full IR lifecycle | Scoped session, tool or identity containment and graduated escalation | Authoritative destination-system records rather than agent self-report; staged restoration | SOC-oriented scenarios; vendor guidance |
+| [Microsoft Respond to Incidents in AI Systems](https://learn.microsoft.com/en-us/security/zero-trust/sfi/incident-response-ai-systems) | Vendor guidance, 2026 | AI security/safety incident remediation stages | Immediate restriction, wider mitigations, then durable source fixes | AI-specific monitoring, repeated validation and watch periods | Broader AI response; not exclusively agent-specific |
+| [OpenAI / MITRE AI Control Incident Classification](https://openai.com/index/classifying-ai-control-incidents/) | Industry draft v0.1, Nov 2026 | Classification and severity, not a response playbook | Separate unauthorized uninstructed actions, near misses and control failures | Independent actual/potential impact ratings and evidence gaps | Complement to triage; does not prescribe containment or recovery |
+| [TC260-PG-202515A](https://www.tc260.org.cn/tc260/tzgg/202509/ace43eefdec6497cb6ee7510dc3aa07a.shtml) - 生成式人工智能服务安全应急响应指南 | China national standards committee secretariat, Sep 2025; published practice guide | Full emergency-response process for public GenAI services | Four severity levels based on service importance, business loss and societal harm; incident response team | Preparation, monitoring, emergency handling, review and improvement; cases in appendix | Includes content governance as well as cyber/data security; not agent-specific |
+| [TC260-PG-20266A](https://www.tc260.org.cn/tc260/tzgg/202607/98b6f259f8a3428b8fe1cfea3c0fb19e.shtml) - 智能体部署使用安全指引 | China national standards committee secretariat, Jul 2026; published practice guide | Agent deployment/use and decommissioning, particularly high-permission personal assistants | Emergency stop capability, minimum privileges, halt associated processes and revoke credentials | Retain necessary logs/configuration before cleanup; track memory and tool activity | Agent-specific companion; not a full incident playbook; preserve incident evidence before decommissioning |
+| [CAC / NDRC / MIIT implementation opinions](https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm) - 智能体规范应用与创新发展实施意见 | China joint central-government policy, May 2026 | Lifecycle governance, risk detection and intervention | User authorization boundaries, human decision rights, behavior controls and blocking | Traceability and recovery capability as governance objectives | Policy context; no detailed forensic or recovery runbook |
+| [Shanghai Communications Administration AI security action](https://shca.miit.gov.cn/zwgk/zcwj/wjfb/art/2026/art_4c0cd541aa774d1db8636113909a088d.html) - 铸盾模都 | China local telecom regulator, 2026 | Sector-specific AI security obligations and emergency preparedness | Defined agent boundaries, second confirmation or human execution for high-risk actions | Trace decisions and tool calls; incident severity, response plans and annual exercise | Local telecom/internet sector scope; not a nationwide generic protocol |
+| [Responsible AI Playbook: Monitoring and Incident Response](https://playbooks.aip.gov.sg/responsibleai/improving-ai-systems/guardrails/monitoring-incident-response/) | Singapore government public-sector guidance, 2026 | Operational response to guardrail/agent failure | Scoped tool or journey disablement; external global stop; human review/fallback | Trace inputs, tools, policy versions and state changes; regression testing and production rechecks | Direct practical public-sector response guidance |
+| [CSA Securing Agentic AI Addendum](https://www.csa.gov.sg/resources/publications/addendum-on-securing-ai-systems/) | Cyber Security Agency of Singapore, Jun 2026 | Agentic risk management and lifecycle security controls | Workflow circuit breakers and human authorization to resume; least privilege | Distributed tracing, tamper-evident logs and monitoring | Technical security companion, not a standalone full IR protocol |
+| [IMDA Model AI Governance Framework for Agentic AI](https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf) | Singapore IMDA, Jan 2026 | Governance of agent deployment and interventions | Risk-based authority, human approval and ability to halt or terminate; fallback | Traceability, ongoing monitoring and repeated testing | Governance and intervention framework; not detailed forensic playbook |
+| [CSA Advisory on Cybersecurity Risks of OpenClaw](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-005/) | Cyber Security Agency of Singapore, May 2026 | Product-specific autonomous agent risk and compromise recovery | Dedicated credentials, scoped agents, proxy and high-risk human approval | Persistent audit data; known-good rebuild including memory, vector stores and downstream services | Concrete recovery guidance; product-specific, not general standard |
+
+### Geographic and methodological implications
+
+- **China:** The TC260 Secretariat has published a GenAI emergency-response guide and a separate agent deployment/use guide. The first includes four severity levels and incident response processes for GenAI services offered to the public in China; the second addresses agent-specific controls and shutdown. The central CAC/NDRC/MIIT policy and Shanghai sectoral notice supplement these with authorization, traceability and preparedness. Content governance and societal-harm definitions are jurisdiction-specific. Sources: National Technical Committee 260 on Cybersecurity Secretariat (TC260); CAC; Shanghai Communications Administration. Chinese titles are retained for exact identification. The summaries are analytical paraphrases, not official translations.
+- **China - emerging work:** The [TC260 July 2026 standardization bulletin](https://www.tc260.org.cn/tc260/xwdt1/202608/b14079fe4610434c909cad6d35676b77.shtml) records a consultation on 智能体交互安全要求 (agent interaction security requirements) from July 29 to August 12, 2026. Final publication was not verified; do not treat the consultation text as a finalized standard.
+- **Singapore:** The public-sector Responsible AI Playbook is especially useful for response workflows; the Cyber Security Agency of Singapore addendum provides architecture-level controls and IMDA provides governance principles. The OpenClaw advisory offers a concrete recovery use case. The Singapore Cyber Security Agency is distinct from the international Cloud Security Alliance.
+- **United States and Canada:** The joint US guidance and Canadian technical guidelines give particular attention to stopping autonomous activity through external controls, securing evidence and validating containment before restart; their primary scope is advanced agent testing or evaluation, not every production enterprise system.
+- **Industry and community:** CoSAI and OWASP provide comprehensive AI incident management structures, while GLASS gives short operational deadlines and an authority matrix. Agent-specific practitioner guides add practical scoping of active runs, queues, persistence, identities and tool effects. The OpenAI/MITRE draft supports severity classification rather than replacing response procedures.
+
+### Recommended combined operational baseline (repository synthesis)
+
+1. Maintain an agent inventory, owners, independent controls and pre-approved authority levels, including emergency suspension and human authorization for high-impact actions.
+2. Classify confirmed, suspected and near-miss events, assess actual and credible potential impact, and distinguish maliciously instructed behavior from uninstructed loss of control where evidence supports it.
+3. Stop unauthorized activity using the smallest effective externally enforced scope; if isolation cannot be verified, expand scope. Verify that background jobs, delegated access and dependent agents are also contained.
+4. Preserve proportional, access-controlled evidence independently of the affected agent; reconcile tool receipts with downstream changes and identify affected parties.
+5. Correct the failed boundary and restore from trusted baselines; validate control efficacy and business continuity, authorize staged restart and monitor for recurrence.
+6. Exercise these processes and measure time to verified containment, residual unauthorized execution, evidence completeness, and recovery acceptance results. Set organization-specific targets; no universal timing or validated comparative effectiveness is inferred from the sources.
+
 ## Recommended Operational Use
 
 These direct sources can be combined into a focused AI incident-response reporting layer:
@@ -144,6 +188,44 @@ The following important resources are not included because they are not dedicate
 These resources may support preparation, detection, investigation, containment, recovery, governance, or threat mapping, but they are broader than the strict scope of this page.
 
 ## References
+
+Arcjet. (2026, December 19). *AI agent incident response: A practical playbook*. https://arcjet.com/learn/ai-agent-incident-response
+
+Australian Signals Directorate, Australian Cyber Security Centre, & international partners. (2026). *Careful adoption of agentic AI services*. https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services
+
+Canadian Artificial Intelligence Safety Institute. (2026, November 30). *Technical guidelines for AI agent containment*. https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment
+
+Cloud Security Alliance AI Safety Initiative. (2026, October 27). *Agentic incident response: Translating frontier lab practices for the enterprise*. https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-incident-response-practices-202610/
+
+Coalition for Secure AI. (2025, October 27). *AI incident response framework* (Version 1.0). https://github.com/cosai-oasis/ws2-defenders/blob/main/incident-response/AI-Incident-Response.md
+
+Cyber Security Agency of Singapore. (2026, May 28). *Advisory on cybersecurity risks of OpenClaw*. https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-005/
+
+Cyber Security Agency of Singapore. (2026, June 17). *Securing agentic AI: An addendum to the guidelines and companion guide on securing AI systems*. https://www.csa.gov.sg/resources/publications/addendum-on-securing-ai-systems/
+
+Cyberspace Administration of China, National Development and Reform Commission, & Ministry of Industry and Information Technology. (2026, May 8). *智能体规范应用与创新发展实施意见*. https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm
+
+Government of Singapore. (n.d.). *Monitoring and incident response*. Responsible AI Playbook. https://playbooks.aip.gov.sg/responsibleai/improving-ai-systems/guardrails/monitoring-incident-response/
+
+Infocomm Media Development Authority. (2026, January). *Model AI governance framework for agentic AI*. https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf
+
+Microsoft. (2026). *Respond to incidents in AI systems*. Microsoft Learn. https://learn.microsoft.com/en-us/security/zero-trust/sfi/incident-response-ai-systems
+
+National Cyber Security Centre. (2026, August 20). *Managing the cyber risk of agentic AI*. https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai
+
+National Institute of Standards and Technology, National Security Agency, & Cybersecurity and Infrastructure Security Agency. (2026, October). *Key practices for incident readiness and response in super intelligence training and evaluation* (Version 1.0, PP-26-4396). https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation
+
+National Technical Committee 260 on Cybersecurity Secretariat. (2025, September). *网络安全标准实践指南——生成式人工智能服务安全应急响应指南* (TC260-PG-202515A). https://www.tc260.org.cn/tc260/tzgg/202509/ace43eefdec6497cb6ee7510dc3aa07a.shtml
+
+National Technical Committee 260 on Cybersecurity Secretariat. (2026a, July 1). *网络安全标准实践指南——智能体部署使用安全指引* (TC260-PG-20266A). https://www.tc260.org.cn/tc260/tzgg/202607/98b6f259f8a3428b8fe1cfea3c0fb19e.shtml
+
+National Technical Committee 260 on Cybersecurity Secretariat. (2026b, August 12). *网络安全标准化工作月报 2026年7月*. https://www.tc260.org.cn/tc260/xwdt1/202608/b14079fe4610434c909cad6d35676b77.shtml
+
+OWASP GenAI Security Project. (2025, July 28). *GenAI incident response guide* (Version 1.0). https://genai.owasp.org/resource/genai-incident-response-guide-1-0/
+
+Shanghai Communications Administration. (2026). *上海市通信管理局关于开展“铸盾模都”2026年人工智能安全赋能专项行动的通知*. https://shca.miit.gov.cn/zwgk/zcwj/wjfb/art/2026/art_4c0cd541aa774d1db8636113909a088d.html
+
+Wise, E. (2026, November 19). *AI incident response: A practical playbook for security teams*. Zenity. https://zenity.io/academy/ai-incident-response
 
 Argyrakos, S. (2026, December). *GLASS incident response protocol* (Version 1.0). https://spyrosarg.github.io/GLASS/
 
