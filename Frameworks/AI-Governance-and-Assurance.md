@@ -36,6 +36,28 @@ This page maps AI governance, assurance, safety, cybersecurity, responsibility, 
 | 22 | Collins Mwange / AIAF Community | [AI Assurance Framework - AIAF Sentry](https://github.com/mbwika/AI-Assurance-Framework) | Open-source, evidence-driven platform for continuous assurance across models, RAG, agents, runtime, deployment, supply chain, and compliance | 2026 | Yes - Apache License 2.0 | Operational AI assurance, adoption triage, control validation, continuous monitoring, and evidence export |
 | 23 | AIUC-1 Consortium | [AIUC-1](https://www.aiuc-1.com/) | Industry-developed security, safety, reliability, accountability, data and privacy assurance standard with certification requirements for enterprise AI agents | 2026, refreshed quarterly | Public requirements; certification and third-party audit model | AI-agent vendor assurance, procurement due diligence, control testing, and certification |
 | 24 | Jan van Dijke | [AI Baseline Control Framework (AI BCF)](https://aibcf.org/) | Practical baseline of 20 AI governance controls mapped to NIST AI RMF, ISO/IEC 42001, and the EU AI Act | October 2, 2026 - v1.0 | Free, public framework - CC BY-SA 4.0 | AI governance baseline, system inventory, AI access control, and operational monitoring |
+| 25 | Institute for Technology Stewardship | [CI-AIGAF v1.0](https://www.technologystewardship.org/ci-aigaf.html) | Evidence-bound AI operational authority, lifecycle assurance and safe recovery for essential services | August 24, 2026 | Public specification; independent framework | Critical infrastructure AI governance and operational assurance |
+
+## CI-AIGAF - Critical Infrastructure AI Governance and Assurance Framework
+
+[CI-AIGAF v1.0](https://www.technologystewardship.org/ci-aigaf.html) is an independent framework published by the Institute for Technology Stewardship on August 24, 2026 (framework author: Gaurav Arora). It addresses AI-enabled services affecting critical infrastructure and essential services. Its distinctive principle is that technical capability and successful evaluation do not themselves authorize operational action.
+
+| Component | Operational purpose |
+| --- | --- |
+| P01-P18 across six concurrent domains | Govern authorization, resilience and human command; identity and suppliers; response and continuity; output and information integrity; public-interest and systemic risk |
+| R0 and G0-G9 | Lifecycle review and authorization gates |
+| EQ1-EQ9 | Assess evidence quality and consider contradictory evidence |
+| Assurance Validity Envelope (AVE) | Set the conditions under which assurance findings remain valid |
+| Operational Authority Envelope (OAE) | Bound the permitted scope of AI-enabled actions |
+| P13 | Integrate assurance findings and formally authorize, restrict, suspend or restore authority |
+
+### Recommended use within AI Cyber Shield
+
+- For AI-enabled critical infrastructure and OT, define permitted actions and prohibited actions before operational deployment; bind permissions to identities, tools, assets and operating conditions.
+- Test independent safeguards against credible time-to-harm, demonstrable intervention latency, and safe recovery; do not rely on nominal human oversight alone.
+- Maintain a traceable assurance case covering evidence quality, counterevidence, unresolved risk, configuration changes, runtime restrictions, fallback and reauthorization.
+- Test cross-sector dependencies, common-mode failures and cascading service disruptions; include suppliers and shared AI services.
+- Combine this framework with applicable sector regulation, functional safety, NIST AI RMF, ISO/IEC 42001 and existing technical security controls. CI-AIGAF is not an official standard, regulatory instrument or certification scheme. Its operational effectiveness must be validated in each deployment.
 
 ## AI Baseline Control Framework (AI BCF)
 
@@ -208,6 +230,8 @@ FAIR Institute. (2024). *FAIR-AIR approach playbook: Using a FAIR-based risk app
 Google. (2023). *Secure AI framework*. https://saif.google/
 
 Google DeepMind. (2024). *Frontier safety framework*. https://deepmind.google/
+
+Institute for Technology Stewardship. (2026, August 24). *CI-AIGAF v1.0: Critical infrastructure AI governance & assurance framework: Public framework specification* (Version 1.0). https://www.technologystewardship.org/ci-aigaf.html
 
 International Organization for Standardization. (2022). *ISO/IEC 23053:2022 Framework for artificial intelligence systems using machine learning*. https://www.iso.org/
 
