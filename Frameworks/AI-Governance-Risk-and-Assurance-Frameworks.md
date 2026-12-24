@@ -55,11 +55,13 @@ This page lists selected AI frameworks, standards, legal instruments, assurance 
 | 49 | U.S. Executive Office | Executive Order 14409, Promoting Advanced Artificial Intelligence Innovation and Security | Current 2026 executive order addressing AI innovation and security, AI-enabled cybersecurity, protection of critical infrastructure and government systems, and enforcement against unlawful AI-enabled computer access. | June 2, 2026 | Public directive | Current U.S. AI and cybersecurity policy | [EO 14409](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/) |
 | 50 | Institute for AI Policy and Strategy | Risk Reporting for Developers' Internal AI Model Use | Harmonized reporting approach for risks created when frontier developers deploy their most capable models internally before public release, with relevance to SB 53, RAISE, and the EU GPAI Code of Practice. | April 29, 2026 | Public research | Internal frontier-model risk governance and assurance | [IAPS Internal Model Risk Reporting](https://www.iaps.ai/research/risk-reporting-for-developers-internal-ai-model-use) |
 | 51 | Australian Government / National Artificial Intelligence Centre | [Voluntary AI Safety Standard (VAISS)](Australia-Voluntary-AI-Safety-Standard.md) | Ten voluntary guardrails for AI accountability, risk management, system and data protection, testing, human oversight, transparency, contestability, supply-chain information, records, and stakeholder impacts. The department's October 2025 Guidance for AI Adoption evolves and simplifies the standard. | 2024; evolved October 2025 | Yes | Responsible AI governance and cybersecurity | [VAISS](https://www.industry.gov.au/publications/voluntary-ai-safety-standard) |
+| 52 | Institute for Technology Stewardship | CI-AIGAF v1.0 | Links critical infrastructure AI action permissions to assurance evidence, authorization gates, continuous monitoring and recovery. | August 24, 2026 | Public specification; independent framework | Critical infrastructure AI governance and assurance | [CI-AIGAF](https://www.technologystewardship.org/ci-aigaf.html) |
 
 ## Practical Mapping
 
 | Need | Recommended Starting Frameworks |
 |---|---|
+| Critical infrastructure AI operational authorization | [CI-AIGAF](AI-Governance-and-Assurance.md#ci-aigaf---critical-infrastructure-ai-governance-and-assurance-framework), NIST AI RMF and applicable sector safety and cybersecurity requirements |
 | Enterprise AI governance | ISO/IEC 42001, NIST AI RMF, OECD AI Principles, Microsoft Responsible AI Standard |
 | AI risk management | NIST AI RMF, ISO/IEC 23894, CSA AI Controls Matrix |
 | Quantitative AI cyber risk analysis | FAIR-AIR, FAIR, FAIR-MAM, and FAIR-CAM, combined with a system-specific threat model and validated organizational data |
@@ -125,6 +127,8 @@ Executive Office of the President. (2026, June 2). *Executive Order 14409: Promo
 FAIR Institute. (2024). *FAIR-AIR approach playbook: Using a FAIR-based risk approach to expedite AI adoption at your organization*. https://www.fairinstitute.org/hubfs/FAIR-AIR%20Approach%20Playbook.pdf
 
 Google. (2023). *Secure AI framework*. https://saif.google/
+
+Institute for Technology Stewardship. (2026, August 24). *CI-AIGAF v1.0: Critical infrastructure AI governance & assurance framework: Public framework specification* (Version 1.0). https://www.technologystewardship.org/ci-aigaf.html
 
 International Organization for Standardization. (2023). *ISO/IEC 42001:2023: Information technology — Artificial intelligence — Management system*. https://www.iso.org/standard/81230.html
 
