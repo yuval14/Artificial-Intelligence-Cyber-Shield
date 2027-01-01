@@ -4,9 +4,11 @@
 
 [Interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) · [JSON index](knowledge-index.json) · [Independent AI Security Researchers & Practitioner Blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
 
-This index covers 78 research documents across 15 knowledge areas. It excludes repository governance and deployment files and is not a count of individual external references.
+This index covers 81 research documents across 15 knowledge areas. It excludes repository governance and deployment files and is not a count of individual external references.
 
 ## AI Agent Security
+
+- [Agent authorization, identity and MCP security - December 2026](AI-Agent-Security/December-2026-Agent-Authorization-and-MCP.md)
 
 - [LASER AI - Lifecycle Assurance for Agentic AI in Space Systems](AI-Agent-Security/LASER-AI-Mission-Assurance.md)
 
@@ -25,6 +27,9 @@ This index covers 78 research documents across 15 knowledge areas. It excludes r
 - [Prompt Injection Defenses](AI-Agent-Security/Prompt-Injection-Defenses.md)
 
 ## AI Control, Containment and Recursive Self-Improvement
+
+- [Agent control, containment and evaluation - December 2026](AI-Control-Containment/December-2026-Agent-Control-and-Evaluation.md)
+- [AI governance and national safety - December 2026](AI-Control-Containment/December-2026-Governance-and-National-AI-Safety.md)
 
 - [Evidence & Trends in AI Monitorability](AI-Control-Containment/UK-AISI-Evidence-Trends-AI-Monitorability.md)
 
