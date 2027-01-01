@@ -52,6 +52,12 @@ Browse the [UK AI Security Institute (AISI)](UK-AISI.md) directory for research 
 
 [Multilingual research hub (13 reviewed sources, December 2026)](AI-Control-Containment/README.md) - national guidance, technical agent containment, monitoring efficacy, meaningful human oversight, multi-agent governance and recursive self-improvement. Source types and research limitations are recorded explicitly.
 
+## December 2026 research update
+
+- [Agent control, containment and evaluation](AI-Control-Containment/December-2026-Agent-Control-and-Evaluation.md) - METR Hawk and four preprints.
+- [Agent authorization, identity and MCP security](AI-Agent-Security/December-2026-Agent-Authorization-and-MCP.md) - one preprint and two individual Internet-Drafts.
+- [AI governance and national safety](AI-Control-Containment/December-2026-Governance-and-National-AI-Safety.md) - Japan Gennai, ISO/IEC DTS 25568 and CETaS.
+
 ## Strategic foresight and national resilience
 
 [Open the interactive Strategic Foresight knowledge hub](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/AI-Strategic-Foresight/) (GitHub Pages, when enabled).

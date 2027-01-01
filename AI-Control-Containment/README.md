@@ -20,6 +20,12 @@ Curated, multilingual literature reviewed on **11 December 2026**. These records
 | China / CAC | [National agent governance](China-CAC-Agent-Governance-2026.md) | Government policy |
 | EU / ENISA | [Machine-speed cyber defense](ENISA-Frontier-AI-Cybersecurity-2026.md) | EU recommendations |
 
+## Additional sources reviewed 2027-01-01
+
+- [Agent control, containment and evaluation](December-2026-Agent-Control-and-Evaluation.md)
+- [Agent authorization, identity and MCP security](../AI-Agent-Security/December-2026-Agent-Authorization-and-MCP.md)
+- [AI governance and national safety](December-2026-Governance-and-National-AI-Safety.md)
+
 ## Synthesis
 
 Three complementary questions should be evaluated independently:
