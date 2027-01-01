@@ -44,6 +44,11 @@ This page lists major AI security frameworks, taxonomies, standards, and control
 | 36 | IBM | Uncertainty Quantification 360 | Open source toolkit for quantifying, evaluating, improving, and communicating AI uncertainty | 2021 | Yes, Apache 2.0 | Reliability assessment, uncertainty communication, and trustworthy AI engineering |
 | 37 | IBM | AI Risk Atlas and Risk Atlas Nexus | Taxonomy and tooling for navigating AI risks, resources, benchmarks, datasets, mitigations, and governance mappings | 2025 | Yes | AI risk taxonomy, governance mapping, compliance workflows, and mitigation planning |
 | 38 | IBM | watsonx.governance | Enterprise AI governance platform for lifecycle governance, risk management, compliance, monitoring, and model oversight | 2023 | Public / commercial platform | Operational AI governance, regulatory compliance, model monitoring, and audit evidence |
+| 39 | Joint Task Force on A.I.-driven Cyber Risks (HKMA-convened) | [Practice Guide for Addressing A.I.-driven Cyber Risks](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf) | Financial-sector guidance for AI-related cybersecurity and operational resilience across NIST CSF 2.0 | 2026-12-30 | Yes, public guidance | AI governance, agent security, monitoring, incident response, and recovery |
+
+## Hong Kong financial-sector AI cyber risk guidance
+
+The [Practice Guide for Addressing A.I.-driven Cyber Risks](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf) was released on December 30, 2026 by the HKMA-convened Joint Task Force on A.I.-driven Cyber Risks ([official announcement](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/)). It provides 35 risk-management considerations organized around NIST CSF 2.0, addressing AI-enabled attacks, security of AI systems, and risks associated with AI-enabled cyber defense. It is particularly relevant to AI inventory and dependencies, agentic AI control, detection and observability, incident management, and operational resilience. The guide is illustrative, risk-based guidance for financial institutions; it does not independently impose new supervisory requirements or establish framework compliance.
 
 ## OWASP and CSA guidance
 
@@ -252,6 +257,8 @@ International Organization for Standardization. (2023). *Artificial intelligence
 International Organization for Standardization. (2023). *ISO/IEC 42001:2023 Artificial intelligence: Management system*. https://www.iso.org/
 
 International Organization for Standardization. (2026). *Cybersecurity: Artificial intelligence (AI): Addressing security threats and compromises to AI systems* (ISO/IEC 27090:2026). https://www.iso.org/standard/27090
+
+Joint Task Force on A.I.-driven Cyber Risks. (2026, December 30). *Practice guide for addressing A.I.-driven cyber risks*. Hong Kong Monetary Authority. https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf
 
 Megas, K., Cuthill, B., Dotter, M., Garris, M., Khemani, I., Patrick, B., Schiro, N., Snyder, J. N., & Zarei, M. (2025). *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile): NIST Community Profile* (NIST IR 8596, initial preliminary draft). National Institute of Standards and Technology. https://csrc.nist.gov/pubs/ir/8596/iprd
 
