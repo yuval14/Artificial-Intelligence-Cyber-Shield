@@ -279,6 +279,40 @@ The JRC report is an evidence-informed practical handbook drawing on comparative
 
 **APA reference:** Bol, E., Trainauskiene, S., Fernández, F., Bosch, F., Glenday, P., Seary, K., Rodriguez, L., & Astudillo, C. (2026). *From mindset to action: A handbook for future-oriented policymaking*. Publications Office of the European Union. https://doi.org/10.2760/9966708
 
+## Systems and Innovation Research - Historical Foundations of Strategic Foresight
+
+**Primary sources:** [Systems and Innovation Research in Transition](https://doi.org/10.1007/978-3-031-66100-6) (Edler & Walz, 2024) and its dedicated chapter, [Foresight: Fifty Years to Think Your Futures](https://doi.org/10.1007/978-3-031-66100-6_4) (Cuhls et al., 2024, pp. 73-106). The open-access Springer volume examines five decades of systems and innovation research, drawing particularly on European and German experience. It is not an AI-specific cybersecurity framework.
+
+### Findings from the source
+
+- **From forecasting to foresight:** The field evolved from seeking a predetermined future to examining alternative plausible, probable and desirable futures, acknowledging uncertainty and complexity.
+- **Institutionalisation and participation:** Foresight increasingly connects diverse actors in innovation systems and is embedded in policy and organisational strategy.
+- **Horizon scanning and machine-based analysis:** Big data, natural language processing and quantitative modelling can extend signal detection and scenario development, but impressive computational capabilities may create false certainty. Human interpretation and scrutiny of underlying assumptions remain necessary (Cuhls et al., 2024, pp. 94-95).
+- **Mission-oriented innovation:** Policy can help direct innovation towards societal challenges. Foresight must balance predefined objectives with openness to unexpected futures; resilience includes adaptation and transformation, rather than recovery alone (Cuhls et al., 2024, p. 92).
+- **Proactive policy and technology assessment:** The volume discusses anticipatory intervention, technology sovereignty and systemic resilience (Lindner et al., 2024, pp. 28-30), and the Collingridge dilemma: early in a technology lifecycle, influence is relatively feasible but consequences are uncertain; later, knowledge improves but changing established systems is harder (Heyen et al., 2024, p. 163).
+
+### Illustrative implications for AI and national cyber resilience (editorial)
+
+| Concept | Defensive policy application |
+| --- | --- |
+| Horizon scanning | Monitor weak signals in AI capabilities, agent autonomy, security evaluation, cryptanalysis and critical supply chains; retain provenance and confidence judgments. |
+| Alternative futures | Stress-test national cyber policies across different capability, adoption and dependency trajectories instead of relying on a single forecast. |
+| Technology assessment and the Collingridge dilemma | Evaluate emerging AI and cryptographic technologies before large-scale procurement; retain changeability and review gates as adoption grows. |
+| Technology sovereignty and resilience | Map cross-sector dependencies, concentration and recovery alternatives; assess systemic and cascading failure scenarios. |
+| Mission-oriented innovation | Connect research priorities, procurement, standards and measurable defensive outcomes to national resilience objectives. |
+| Adaptive governance | Establish recurring assumption reviews, evidence thresholds and policy reassessment triggers. |
+
+An illustrative cycle is: horizon scanning -> strategic intelligence and alternative futures -> technology and systemic risk assessment -> national mission and policy design -> implementation and continuous measurement -> reassessment. This is an editorial adaptation, not a framework or a validated outcome claimed by the authors.
+
+**Evidence boundary:** The book is a historical research anthology, not a systematic global review or an empirical validation of these cyber applications. The supplied PDF was checked for the introduction and relevant chapters; it ends at printed page 290 and does not include the concluding chapter listed in the contents. The open-access source is licensed CC BY 4.0 unless otherwise indicated; this repository provides citations and original annotations, not a reproduction of the publication.
+
+**References**
+
+- Edler, J., & Walz, R. (Eds.). (2024). *Systems and innovation research in transition: Research questions and trends in historical perspective*. Springer. https://doi.org/10.1007/978-3-031-66100-6
+- Cuhls, K., Dönitz, E., Erdmann, L., Gransche, B., Kimpeler, S., Schirrmeister, E., & Warnke, P. (2024). Foresight: Fifty years to think your futures. In J. Edler & R. Walz (Eds.), *Systems and innovation research in transition: Research questions and trends in historical perspective* (pp. 73-106). Springer. https://doi.org/10.1007/978-3-031-66100-6_4
+- Lindner, R., Edler, J., & Daimer, S. (2024). Understanding paradigm change in science, technology, and innovation policy: Between science push and policy pull. In J. Edler & R. Walz (Eds.), *Systems and innovation research in transition: Research questions and trends in historical perspective* (pp. 7-38). Springer. https://doi.org/10.1007/978-3-031-66100-6_2
+- Heyen, N. B., Friedewald, M., Jochem, E., Reiß, T., & Thielmann, A. (2024). Assessing technological innovations: From early warning to the governance of socio-technical transformations. In J. Edler & R. Walz (Eds.), *Systems and innovation research in transition: Research questions and trends in historical perspective* (pp. 145-172). Springer. https://doi.org/10.1007/978-3-031-66100-6_6
+
 ## AI scenarios and capability trajectories
 
 1. Government Office for Science. (2026, June 15). *AI scenarios 2030: Helping policymakers plan for the future of AI*. [GOV.UK](https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai). Government foresight report; five scenarios across three capability trajectories, with security, geopolitical, economic and social implications.

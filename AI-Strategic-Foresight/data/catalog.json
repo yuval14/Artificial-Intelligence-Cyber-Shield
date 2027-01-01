@@ -706,6 +706,36 @@
       "horizon": "Long-term, context-dependent",
       "type": "Official practical handbook",
       "status": "Primary source reviewed (full PDF)"
+    },
+    {
+      "id": "R-FRAUNHOFER-SIR-2024",
+      "title": "Systems and Innovation Research in Transition: Research Questions and Trends in Historical Perspective",
+      "year": 2024,
+      "org": "Fraunhofer ISI / Springer",
+      "category": "Governance",
+      "url": "https://doi.org/10.1007/978-3-031-66100-6",
+      "citation": "Edler, J., & Walz, R. (Eds.). (2024). Systems and innovation research in transition: Research questions and trends in historical perspective. Springer. https://doi.org/10.1007/978-3-031-66100-6",
+      "annotation": "Historical anthology on innovation systems, policy paradigms, technology assessment, strategic foresight and systemic resilience. European/German emphasis; national cyber applications are editorial adaptations, not publisher claims.",
+      "region": "Germany",
+      "language": "English",
+      "horizon": "Historical review of five decades; no fixed forecast horizon",
+      "type": "Open-access edited research volume",
+      "status": "Relevant chapters reviewed in supplied PDF (concluding chapter absent)"
+    },
+    {
+      "id": "R-FRAUNHOFER-FORESIGHT-2024",
+      "title": "Foresight: Fifty Years to Think Your Futures",
+      "year": 2024,
+      "org": "Fraunhofer ISI / Karlsruhe Institute of Technology / Springer",
+      "category": "Methods",
+      "url": "https://doi.org/10.1007/978-3-031-66100-6_4",
+      "citation": "Cuhls, K., Dönitz, E., Erdmann, L., Gransche, B., Kimpeler, S., Schirrmeister, E., & Warnke, P. (2024). Foresight: Fifty years to think your futures. In J. Edler & R. Walz (Eds.), Systems and innovation research in transition: Research questions and trends in historical perspective (pp. 73-106). Springer. https://doi.org/10.1007/978-3-031-66100-6_4",
+      "annotation": "Historical chapter on alternative futures, institutionalisation, participation, mission-oriented agendas, horizon scanning and machine-based approaches; warns against false certainty. Cyber policy applications are editorial.",
+      "region": "Germany",
+      "language": "English",
+      "horizon": "Historical review of five decades; no fixed forecast horizon",
+      "type": "Open-access research book chapter",
+      "status": "Primary source reviewed (chapter in supplied PDF)"
     }
   ],
   "terms": [
