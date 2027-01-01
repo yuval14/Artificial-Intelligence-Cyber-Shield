@@ -1,5 +1,10 @@
 [
   {
+    "title": "Agent authorization, identity and MCP security - December 2026",
+    "path": "AI-Agent-Security/December-2026-Agent-Authorization-and-MCP.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "Agent Management Science - Official Research Reference",
     "path": "AI-Agent-Security/Agent-Management-Science.md",
     "group": "AI Agent Security"
@@ -55,6 +60,11 @@
     "group": "AI Agent Security"
   },
   {
+    "title": "Agent control, containment and evaluation - December 2026",
+    "path": "AI-Control-Containment/December-2026-Agent-Control-and-Evaluation.md",
+    "group": "AI Control and Containment"
+  },
+  {
     "title": "AI Agents Can Self-Govern",
     "path": "AI-Control-Containment/AI-Agents-Can-Self-Govern-2026.md",
     "group": "AI Control and Containment"
@@ -62,6 +72,11 @@
   {
     "title": "AI Control, Containment and Recursive Self-Improvement",
     "path": "AI-Control-Containment/README.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "AI governance and national safety - December 2026",
+    "path": "AI-Control-Containment/December-2026-Governance-and-National-AI-Safety.md",
     "group": "AI Control and Containment"
   },
   {
@@ -110,11 +125,6 @@
     "group": "AI Control and Containment"
   },
   {
-    "title": "에이전틱 AI 제로트러스트 안내서 - Agentic AI Zero Trust Guide",
-    "path": "AI-Control-Containment/KISA-Agentic-Zero-Trust-2026.md",
-    "group": "AI Control and Containment"
-  },
-  {
     "title": "智能体规范应用与创新发展实施意见 - Implementation Opinions on Regulated AI Agent Applications and Development",
     "path": "AI-Control-Containment/China-CAC-Agent-Governance-2026.md",
     "group": "AI Control and Containment"
@@ -122,6 +132,11 @@
   {
     "title": "生成AIおよびAIエージェントを安全に活用するための手引書 - Secure Use of Generative AI and AI Agents",
     "path": "AI-Control-Containment/IPA-Japan-GenAI-Agent-Security-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서 - Agentic AI Zero Trust Guide",
+    "path": "AI-Control-Containment/KISA-Agentic-Zero-Trust-2026.md",
     "group": "AI Control and Containment"
   },
   {

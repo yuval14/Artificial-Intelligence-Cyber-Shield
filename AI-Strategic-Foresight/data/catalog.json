@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "reviewed": "2026-12-11",
   "resources": [
     {
@@ -1079,5 +1079,6 @@
     "Amber - significant measures",
     "Red - major redesign"
   ],
-  "regionalStatus": "Regional candidates transcribed from prior discovery; links and bibliographic metadata have not been independently rechecked in this update. Translated titles may be descriptive."
+  "regionalStatus": "Regional candidates transcribed from prior discovery; links and bibliographic metadata have not been independently rechecked in this update. Translated titles may be descriptive.",
+  "updated": "2027-01-01"
 }
