@@ -4,9 +4,13 @@
 
 [Interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) · [JSON index](knowledge-index.json) · [Independent AI Security Researchers & Practitioner Blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)
 
-This index reflects the research documents present at the time of creation. It excludes repository governance files and is not a count of individual external references.
+This index covers 78 research documents across 15 knowledge areas. It excludes repository governance and deployment files and is not a count of individual external references.
 
 ## AI Agent Security
+
+- [LASER AI - Lifecycle Assurance for Agentic AI in Space Systems](AI-Agent-Security/LASER-AI-Mission-Assurance.md)
+
+- [Agent OSS Dependency Policy](AI-Agent-Security/Agent-OSS-Dependency-Policy.md)
 
 - [Agent Management Science - official research reference](AI-Agent-Security/Agent-Management-Science.md)
 - [PAARA - research reference](AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md)
@@ -21,6 +25,32 @@ This index reflects the research documents present at the time of creation. It e
 - [Prompt Injection Defenses](AI-Agent-Security/Prompt-Injection-Defenses.md)
 
 ## AI Control, Containment and Recursive Self-Improvement
+
+- [Evidence & Trends in AI Monitorability](AI-Control-Containment/UK-AISI-Evidence-Trends-AI-Monitorability.md)
+
+- [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](AI-Control-Containment/Recursive-Self-Improvement-Survey-2026.md)
+
+- [Designing meaningful human oversight in AI](AI-Control-Containment/Meaningful-Human-Oversight-2026.md)
+
+- [How an assessor could investigate control and monitoring of internal AI agents](AI-Control-Containment/METR-Control-Assessment-Monitoring.md)
+
+- [에이전틱 AI 제로트러스트 안내서 - Agentic AI Zero Trust Guide](AI-Control-Containment/KISA-Agentic-Zero-Trust-2026.md)
+
+- [生成AIおよびAIエージェントを安全に活用するための手引書 - Secure Use of Generative AI and AI Agents](AI-Control-Containment/IPA-Japan-GenAI-Agent-Security-2026.md)
+
+- [ENISA's View on Cybersecurity in the Frontier AI Era](AI-Control-Containment/ENISA-Frontier-AI-Cybersecurity-2026.md)
+
+- [On Controllability in Agentic AI: A Survey](AI-Control-Containment/Controllability-Agentic-AI-Survey-2026.md)
+
+- [CCRC-TR-157-2026 - AI Agent Product Security Requirements and Test Evaluation (Certification Notice)](AI-Control-Containment/China-CCRC-Agent-Product-Certification-2026.md)
+
+- [智能体规范应用与创新发展实施意见 - Implementation Opinions on Regulated AI Agent Applications and Development](AI-Control-Containment/China-CAC-Agent-Governance-2026.md)
+
+- [CCN-STIC 863 - Uso seguro de los sistemas de inteligencia artificial en el marco del ENS](AI-Control-Containment/CCN-STIC-863-AI-ENS.md)
+
+- [Technical Guidelines for AI Agent Containment](AI-Control-Containment/CAISI-Agent-Containment-2026.md)
+
+- [AI Agents Can Self-Govern](AI-Control-Containment/AI-Agents-Can-Self-Govern-2026.md)
 
 - [Multilingual literature hub - 13 reviewed sources](AI-Control-Containment/README.md)
 
@@ -114,3 +144,7 @@ This index reflects the research documents present at the time of creation. It e
 - [OpenAI Hugging Face Autonomous Agent Incident](Threat-Landscape/OpenAI-Hugging-Face-Autonomous-Agent-Incident.md)
 - [Threat Landscape](Threat-Landscape/README.md)
 - [Safety Induced Analysis Denial SIAD](Threat-Landscape/Safety-Induced-Analysis-Denial-SIAD.md)
+
+## Research Blogs
+
+- [Independent AI Security Researchers & Practitioner Blogs](Independent-AI-Security-Researchers-and-Practitioner-Blogs.md)

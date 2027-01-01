@@ -10,6 +10,11 @@
     "group": "AI Agent Security"
   },
   {
+    "title": "Agent OSS Dependency Policy",
+    "path": "AI-Agent-Security/Agent-OSS-Dependency-Policy.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "Agentic Reasoning Security",
     "path": "AI-Agent-Security/Agentic-Reasoning-Security.md",
     "group": "AI Agent Security"
@@ -35,6 +40,11 @@
     "group": "AI Agent Security"
   },
   {
+    "title": "LASER AI - Lifecycle Assurance for Agentic AI in Space Systems",
+    "path": "AI-Agent-Security/LASER-AI-Mission-Assurance.md",
+    "group": "AI Agent Security"
+  },
+  {
     "title": "PAARA - Permission-Aware Retrieval and Agent Risk Assessment",
     "path": "AI-Agent-Security/PAARA-Permission-Aware-Retrieval-and-Agent-Risk-Assessment.md",
     "group": "AI Agent Security"
@@ -43,6 +53,76 @@
     "title": "Prompt Injection Defenses",
     "path": "AI-Agent-Security/Prompt-Injection-Defenses.md",
     "group": "AI Agent Security"
+  },
+  {
+    "title": "AI Agents Can Self-Govern",
+    "path": "AI-Control-Containment/AI-Agents-Can-Self-Govern-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "AI Control, Containment and Recursive Self-Improvement",
+    "path": "AI-Control-Containment/README.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "CCN-STIC 863 - Uso seguro de los sistemas de inteligencia artificial en el marco del ENS",
+    "path": "AI-Control-Containment/CCN-STIC-863-AI-ENS.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "CCRC-TR-157-2026 - AI Agent Product Security Requirements and Test Evaluation (Certification Notice)",
+    "path": "AI-Control-Containment/China-CCRC-Agent-Product-Certification-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "Designing meaningful human oversight in AI",
+    "path": "AI-Control-Containment/Meaningful-Human-Oversight-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "ENISA's View on Cybersecurity in the Frontier AI Era",
+    "path": "AI-Control-Containment/ENISA-Frontier-AI-Cybersecurity-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "Evidence & Trends in AI Monitorability",
+    "path": "AI-Control-Containment/UK-AISI-Evidence-Trends-AI-Monitorability.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "How an assessor could investigate control and monitoring of internal AI agents",
+    "path": "AI-Control-Containment/METR-Control-Assessment-Monitoring.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "On Controllability in Agentic AI: A Survey",
+    "path": "AI-Control-Containment/Controllability-Agentic-AI-Survey-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
+    "path": "AI-Control-Containment/Recursive-Self-Improvement-Survey-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "Technical Guidelines for AI Agent Containment",
+    "path": "AI-Control-Containment/CAISI-Agent-Containment-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서 - Agentic AI Zero Trust Guide",
+    "path": "AI-Control-Containment/KISA-Agentic-Zero-Trust-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "智能体规范应用与创新发展实施意见 - Implementation Opinions on Regulated AI Agent Applications and Development",
+    "path": "AI-Control-Containment/China-CAC-Agent-Governance-2026.md",
+    "group": "AI Control and Containment"
+  },
+  {
+    "title": "生成AIおよびAIエージェントを安全に活用するための手引書 - Secure Use of Generative AI and AI Agents",
+    "path": "AI-Control-Containment/IPA-Japan-GenAI-Agent-Security-2026.md",
+    "group": "AI Control and Containment"
   },
   {
     "title": "AI Free Courses",
@@ -55,13 +135,13 @@
     "group": "AI Incident Repositories"
   },
   {
-    "title": "OWASP Agentic AI Security Incidents",
-    "path": "AI-Incident-Repositories/OWASP-Agentic-AI-Security-Incidents.md",
+    "title": "AI Incident Repositories",
+    "path": "AI-Incident-Repositories/README.md",
     "group": "AI Incident Repositories"
   },
   {
-    "title": "AI Incident Repositories",
-    "path": "AI-Incident-Repositories/README.md",
+    "title": "OWASP Agentic AI Security Incidents",
+    "path": "AI-Incident-Repositories/OWASP-Agentic-AI-Security-Incidents.md",
     "group": "AI Incident Repositories"
   },
   {
@@ -88,16 +168,6 @@
     "title": "AI Workforce",
     "path": "AI-Workforce/AI-Workforce.md",
     "group": "AI Workforce"
-  },
-  {
-    "title": "OWASP AI Security",
-    "path": "OWASP-AI-Security.md",
-    "group": "Frameworks"
-  },
-  {
-    "title": "UK AI Security Institute (AISI)",
-    "path": "UK-AISI.md",
-    "group": "Frameworks"
   },
   {
     "title": "AI Agent Security",
@@ -160,11 +230,6 @@
     "group": "Frameworks"
   },
   {
-    "title": "Prompt Structuring and Requirements Syntax for Cybersecurity",
-    "path": "Frameworks/Prompt-Structuring-and-Requirements-Syntax-for-Cybersecurity.md",
-    "group": "Frameworks"
-  },
-  {
     "title": "CUSTODY Autonomous Agent Containment Framework",
     "path": "Frameworks/CUSTODY-Autonomous-Agent-Containment-Framework.md",
     "group": "Frameworks"
@@ -205,8 +270,18 @@
     "group": "Frameworks"
   },
   {
+    "title": "NIST IR 8605 - Control Overlays for Securing SI Systems",
+    "path": "Frameworks/NIST-IR-8605-COSIS-Control-Overlays.md",
+    "group": "Frameworks"
+  },
+  {
     "title": "NIST TEVV Athlon Framework",
     "path": "Frameworks/NIST-TEVV-Athlon-Framework.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "OWASP AI Security",
+    "path": "OWASP-AI-Security.md",
     "group": "Frameworks"
   },
   {
@@ -220,8 +295,18 @@
     "group": "Frameworks"
   },
   {
+    "title": "Prompt Structuring and Requirements Syntax for Cybersecurity",
+    "path": "Frameworks/Prompt-Structuring-and-Requirements-Syntax-for-Cybersecurity.md",
+    "group": "Frameworks"
+  },
+  {
     "title": "Queensland Government FAIRA",
     "path": "Frameworks/Queensland-Government-FAIRA.md",
+    "group": "Frameworks"
+  },
+  {
+    "title": "UK AI Security Institute (AISI)",
+    "path": "UK-AISI.md",
     "group": "Frameworks"
   },
   {
@@ -235,9 +320,19 @@
     "group": "Frameworks"
   },
   {
+    "title": "When AI Checks AI: A Governance Structure for Recursive Self-Improvement",
+    "path": "Frameworks/SaferAI-When-AI-Checks-AI-RSI-Governance.md",
+    "group": "Frameworks"
+  },
+  {
     "title": "AI Organizational Certifications",
     "path": "Organizational-Certifications/AI-Organizational-Certifications.md",
     "group": "Organizational Certifications"
+  },
+  {
+    "title": "Professional AI Security and AI Safety Certifications",
+    "path": "Professional-Certifications/Professional-AI-Security-and-AI-Safety-Certifications.md",
+    "group": "Professional Certifications"
   },
   {
     "title": "Professional Certifications / CAIO Executive Certification",
@@ -250,9 +345,9 @@
     "group": "Professional Certifications"
   },
   {
-    "title": "Professional AI Security and AI Safety Certifications",
-    "path": "Professional-Certifications/Professional-AI-Security-and-AI-Safety-Certifications.md",
-    "group": "Professional Certifications"
+    "title": "Independent AI Security Researchers & Practitioner Blogs",
+    "path": "Independent-AI-Security-Researchers-and-Practitioner-Blogs.md",
+    "group": "Research Blogs"
   },
   {
     "title": "System Hardening Against AI Threats",
@@ -285,13 +380,13 @@
     "group": "Threat Landscape"
   },
   {
-    "title": "Threat Landscape",
-    "path": "Threat-Landscape/README.md",
+    "title": "Safety Induced Analysis Denial SIAD",
+    "path": "Threat-Landscape/Safety-Induced-Analysis-Denial-SIAD.md",
     "group": "Threat Landscape"
   },
   {
-    "title": "Safety Induced Analysis Denial SIAD",
-    "path": "Threat-Landscape/Safety-Induced-Analysis-Denial-SIAD.md",
+    "title": "Threat Landscape",
+    "path": "Threat-Landscape/README.md",
     "group": "Threat Landscape"
   }
 ]
